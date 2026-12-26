@@ -27,5 +27,3 @@ La decisión que debe tomar un responsable de una compañía de telecomunicacion
 Para el usuario hay una decisión simple que no necesita abogado: una tarjeta comprada sin identidad es una tarjeta que puede usarse en tu nombre o contra ti, y pedir el documento en la compra no es humillación sino el eslabón que permite saber quién envió el mensaje que te extorsiona.
 
 Lo que no sabemos: el detalle de las infracciones por operador, si las multas serán recurridas ante los tribunales, si se publicaron los indicadores de medición y si cambió el método de supervisión entre 2024 y 2026. El comunicado dio totales y razones generales y no publicó tablas de medición.
-
-Descripción de portada (estilo 2, sin texto de fuente, solo el logotipo): un estante con tarjetas SIM empaquetadas y delante un cuaderno de nombres abierto y un bolígrafo, sin rostros y sin logotipos. Categoría: Noticias. Etiquetas: Argelia, telecomunicaciones, identificación de abonados, multas, calidad de servicio, Mobilis.

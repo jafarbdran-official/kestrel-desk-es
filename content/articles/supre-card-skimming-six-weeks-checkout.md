@@ -27,5 +27,3 @@ La decisión que debe tomar un responsable de una tienda en línea árabe se red
 Para el cliente hay una decisión simple: si pagaste en una tienda durante un periodo sospechoso, vigila tu extracto al menos dos semanas y pide una tarjeta nueva si aparece cualquier cargo que no reconozcas, porque la tarjeta robada suele usarse semanas después, no el mismo día.
 
 Lo que no sabemos: si las tarjetas se usaron realmente, cuántas personas exactamente sufrieron el robo, si la empresa revelará detalles del proveedor por el que entró el código y si los proveedores donde se alojaron los scripts cambiarán sus prácticas. Lo que sabemos es que pasaron seis semanas antes de la detección, y que la detección vino de investigadores externos y no de la tienda.
-
-Descripción de portada (estilo 2, sin texto de fuente, solo el logotipo): la pantalla de un teléfono con una página de pago iluminada dentro de un coche de noche y un reflejo de luz en el cristal, sin rostros y sin logotipos. Categoría: Brechas de datos. Etiquetas: Supré, skimming de tarjetas, comercio electrónico, WebRTC, código de terceros, Australia.

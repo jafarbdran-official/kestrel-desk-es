@@ -27,5 +27,3 @@ La decisión que debe tomar un responsable de una empresa saudí o que opera en 
 Queda un punto sobre la inteligencia artificial, que explica el momento: los modelos y herramientas necesitan datos para entrenar y funcionar, y la clasificación decidirá qué datos pueden llegar a qué herramienta. Una organización que no clasifica no sabrá qué datos dio a qué modelo, y esa es una pregunta que se le hará.
 
 Lo que no sabemos: si se adoptará la redacción final tal como está, cuáles serán los criterios de evaluación de impacto que publique la Oficina Nacional, si la política de soberanía añadirá obligaciones de localización y cómo tratarán las entidades los datos mixtos. La consulta cierra el 26 de diciembre y la redacción final no se ha publicado.
-
-Descripción de portada (estilo 2, sin texto de fuente, solo el logotipo): estanterías metálicas de archivo en un almacén oscuro con pequeñas lámparas en cada estante, sin personas y sin logotipos. Categoría: Privacidad. Etiquetas: Arabia Saudí, SDAIA, clasificación de datos, soberanía de datos, protección de datos, inteligencia artificial.

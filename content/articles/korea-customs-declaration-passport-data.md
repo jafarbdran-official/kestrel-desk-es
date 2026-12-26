@@ -29,5 +29,3 @@ La decisión que debe tomar un responsable de un portal de servicios públicos e
 Al viajero le queda algo que hacer: vigilar los mensajes que digan venir de aduanas en las próximas semanas, no introducir datos de pasaporte en un enlace que llegue por mensaje, y desconfiar de una llamada que pida confirmar una «declaración pendiente» o pagar una multa.
 
 Lo que no sabemos todavía: quién llevó a cabo el ataque, por qué la entidad lo describió como asistido por IA, la ventana temporal exacta de los registros expuestos, y si salieron números de pasaporte completos o quedaron enmascarados como dijo la entidad. La entidad dijo que la investigación continúa.
-
-Descripción de portada (estilo 2, sin texto de fuente, solo el logotipo): una sala de llegadas de un aeropuerto internacional de noche, viajeros rellenando formularios en el móvil, un panel informativo iluminado sin texto legible, sin logotipos. Categoría: Brechas de datos. Etiquetas: Corea del Sur, aduanas, datos de viajeros, pasaportes, retención de datos, phishing.
