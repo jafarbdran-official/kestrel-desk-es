@@ -1,0 +1,31 @@
+---
+title: "Konami: la cifra cayó de 390.000 a 36.000, y el archivo conservó tarjetas caducadas y códigos de seguridad"
+date: "2026-12-26"
+category: "Filtraciones de datos"
+slug: "konami-sports-archive-expired-cards"
+summary: "Konami Sports de Japón anunció el 17 de diciembre un acceso no autorizado a su antigua tienda en línea y publicó el 23 de diciembre los resultados de la investigación, diciendo que el número de clientes afectados es de 36.047 registros en lugar de unos 390.000 del primer anuncio, y que se filtraron datos de tarjetas antiguas de 2.774 clientes en lugar de unos 2.800, según el aviso publicado en el "
+cover: "/assets/covers/konami-sports-archive-expired-cards.webp"
+tags: ["Konami", "Japón", "datos de pago", "retención de datos", "phishing", "tienda en línea"]
+---
+
+Konami Sports de Japón anunció el 17 de diciembre un acceso no autorizado a su antigua tienda en línea y publicó el 23 de diciembre los resultados de la investigación, diciendo que el número de clientes afectados es de 36.047 registros en lugar de unos 390.000 del primer anuncio, y que se filtraron datos de tarjetas antiguas de 2.774 clientes en lugar de unos 2.800, según el aviso publicado en el sitio de la empresa. En cambio, medios tecnológicos informaron el 19 y 21 de diciembre cifras del anuncio de la empresa que llegan a 2,24 millones de registros de inscripción y 6 millones de registros de envío, una discrepancia que no pude reconciliar con los textos publicados.
+
+La diferencia entre las cifras es la verdadera noticia, porque mide algo más importante que el tamaño de la fuga: cuánto sabía la empresa de su propio archivo el primer día. Un primer anuncio se construye sobre una estimación máxima, uno final sobre un inventario, y la distancia entre ambos es la distancia entre un sistema que no sabe qué contiene y uno que ha empezado a contar. Aquí la cifra cayó a una décima parte de lo anunciado primero, lo que no significa que la noticia estuviera exagerada sino que la primera cifra de cualquier incidente es un techo, no un recuento.
+
+Los datos que la empresa situó en el rango filtrado: nombre, fecha de nacimiento, teléfono, dirección, correo electrónico, historial de compras con identificador de producto, importe y fecha, y sexo, de clientes registrados hasta el 15 de abril de 2018, y que los datos de tarjeta filtrados corresponden a tarjetas caducadas todas antes del ataque. La empresa dijo que los datos estaban en un sistema separado del de su club deportivo, que no se confirmó intrusión en el sistema de socios, y que dejó de almacenar datos de tarjetas nuevas después del 16 de abril de 2018 al pasar a no retener datos de pago.
+
+La condición técnica que hizo la fuga más amplia de lo necesario no es una falla sino una decisión de retención. El sistema conservó datos de tarjetas caducadas, códigos de seguridad y registros que se remontan a 2003, en una tienda que dejó de operar en 2023. Los datos sin función son datos que ningún proceso operativo protege, porque nadie los actualiza, los vigila ni pregunta por ellos, pero siguen legibles para quien alcanza el servidor.
+
+La pequeña fecha del aviso merece una segunda lectura: la empresa dice que dejó de almacenar datos de tarjetas nuevas después del 16 de abril de 2018. Eso significa que la práctica ya se sabía inaceptable antes de esa fecha, y la decisión esperó a que cambiara el sistema. Es un patrón recurrente: la organización conoce la regla, aplaza aplicarla hasta la próxima actualización, y los datos viejos siguen ahí porque borrarlos parece perder un archivo y no eliminar un riesgo.
+
+¿Quién está realmente expuesto? El cliente que se registró antes de 2018, cuyo riesgo hoy es phishing y suplantación y no retirada de dinero, porque sus tarjetas están caducadas. Pero el riesgo no termina ahí: nombre, dirección, fecha de nacimiento y fecha de compra juntos construyen un mensaje convincente que dice: tenemos un envío a su nombre, confirme su dirección. ¿Quién cree estar expuesto y no lo está? El socio del club deportivo que se registró después de 2018, porque la empresa dice que el sistema del club es separado y no fue atacado, y que no retiene tarjetas nuevas.
+
+La idea que merece una pausa es que los datos de pago viejos son más peligrosos que los nuevos en este contexto concreto: una tarjeta actual se cancela y se repone en minutos, mientras un número caducado con código de seguridad, fecha de nacimiento y dirección sirve para suplantar a alguien ante otra entidad, o para convencer a un agente de atención de que quien llama es el titular.
+
+Un punto sobre lo que se filtró: lo que salió no son tarjetas usables para gastar, sino material con el que se construye confianza falsa. Una institución que guarda un archivo así no conserva historia, conserva una herramienta para que otro la use después, y por eso borrar el archivo es una decisión de seguridad y no administrativa.
+
+La decisión que debe tomar un responsable de una empresa árabe con una tienda antigua o un archivo de clientes se reduce a cuatro puntos. Primero, decidir qué debe borrarse, y la pregunta no es si necesitamos estos datos sino si tienen función hoy. Segundo, borrar por completo los datos de pago antiguos, códigos de seguridad incluidos, porque guardar un código de seguridad es un error que no debe repetirse después de 2018. Tercero, apagar los sistemas que ya no operan en lugar de dejarlos en la red con la excusa de consultarlos cuando haga falta. Cuarto, preparar un inventario de cifras por adelantado, porque el primer anuncio será un techo, y quien tiene el inventario anuncia una cifra correcta desde el inicio y se ahorra una corrección pública.
+
+Lo que no sabemos por ahora: por qué divergen las cifras publicadas, si las cifras mayores corresponden a otra tienda del grupo, si los datos filtrados se usaron y quién entró. La empresa dijo que la investigación continúa y que informó a la Comisión de Protección de la Información Personal.
+
+Descripción de portada (estilo 2, sin texto de fuente, solo el logotipo): un almacén con cajas de cartón con etiquetas de envío antiguas y una sola lámpara colgada, sin personas y sin logotipos. Categoría: Brechas de datos. Etiquetas: Konami, Japón, datos de pago, retención de datos, phishing, tienda en línea.
