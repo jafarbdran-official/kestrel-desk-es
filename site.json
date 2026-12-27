@@ -82,7 +82,7 @@
   "nf_text": "La página que busca no existe o su dirección ha cambiado.",
   "nf_btn": "Ir a la portada",
   "stub_chip": "En migración",
-  "stub_text": "Este artículo está publicado en el sitio actual y se reconstruirá aquí con el resto del archivo cuando llegue la exportación completa. La dirección y la fecha de publicación se mantienen, así que nada cambia para el lector.",
+  "stub_text": "Esta página conserva una dirección del sitio antiguo. El artículo se reconstruirá aquí cuando llegue la exportación completa; la dirección y la fecha de publicación se mantienen.",
   "stub_link": "Leerlo ahora en el sitio actual",
   "logo_alt": "Logotipo de Jafar Bdran",
   "mode": "Cambiar entre día y noche",
