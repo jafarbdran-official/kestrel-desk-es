@@ -45,3 +45,5 @@ Funciona con ColorOS 17 y funciones como la interacción en la nube, la escritur
 ### Mi opinión
 
 El Reno 17 Pro es el teléfono por el que OPPO debería tomarse más en serio que por la carísima serie Find. Un equipo con pantalla pequeña, batería de 7250 mAh y cámara de 200 MP desde 4199 yuanes es una oferta fuerte en un mercado donde la gente se queja de que los teléfonos crecen y se encarecen.
+
+La pregunta es el precio global. La cifra china dice poco en la región árabe, donde los teléfonos llegan con impuestos, envío y un tipo de cambio distinto. Si el equipo llega con un precio cercano al de la gama alta, pierde su primera ventaja.

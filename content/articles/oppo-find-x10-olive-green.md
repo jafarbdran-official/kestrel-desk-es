@@ -45,3 +45,5 @@ No es seguro que la versión verde oliva llegue a los mercados de Oriente Medio,
 ### Mi opinión
 
 Lanzar un color nuevo se ha convertido en un sustituto barato de lanzar un equipo. No es un defecto en sí mismo, pero revela que el ciclo de innovación en la gama alta se ha vuelto más lento que el ciclo de marketing. Las empresas necesitan noticias cada dos meses, el hardware no cambia cada dos meses, así que llenan el hueco con colores.
+
+Lo que merece seguimiento es el precio más que el color. Si la versión verde oliva llega solo con la configuración superior, será un aumento de coste y no una opción adicional, y eso es lo que el comprador debe saber antes de decidir.

@@ -47,3 +47,5 @@ El mercado de la tableta económica en la región árabe se apoya en dos usos: l
 ### Mi opinión
 
 Esta tableta entiende bien su función: pantalla grande, batería enorme y precio bajo, con concesiones claras en rendimiento. Es la forma correcta de una tableta económica, porque quien la compra no quiere ejecutar juegos pesados sino ver, leer y hacer llamadas.
+
+La cifra que merece atención es la de 1400 ciclos de carga: OPPO declara abiertamente la vida de la batería, algo poco común en esta categoría. Si las empresas anunciaran este dato en todos sus equipos, elegir sería mucho más fácil, porque la vida de la batería es lo que determina de verdad la vida de una tableta.

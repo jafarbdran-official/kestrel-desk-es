@@ -21,3 +21,5 @@ Un material de cristal suave y efectos de luz que responden al tacto y al arrast
 ### Disponibilidad
 
 La página indica que el despliegue empieza a principios de noviembre de 2026 y que el calendario es estimativo y varía según la región, el operador y el modelo.
+
+Mi opinión: las cifras proceden de pruebas internas de la empresa, y una diferencia de una fracción de segundo entre dos versiones del sistema necesita una medición independiente.

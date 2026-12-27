@@ -47,3 +47,5 @@ En cambio, el OnePlus 12R, el Nord 5 y el Nord CE5 se actualizan a mediados de d
 ### Mi opinión
 
 El valor de este calendario no está en las fechas sino en el mensaje: tres marcas bajo una misma empresa comparten ahora un sistema y un calendario, lo que ahorra a la empresa un coste de desarrollo importante pero hace que los tres teléfonos se parezcan en la experiencia. Quien compra un Realme o un OnePlus sabe hoy que recibe una interfaz muy cercana a la de OPPO.
+
+Ojalá la empresa publicara fechas por región en lugar de un calendario global único. Quien tiene un teléfono en Damasco o Beirut no puede saber con este calendario si se refiere a su región, y esa ambigüedad se repite cada mes.
