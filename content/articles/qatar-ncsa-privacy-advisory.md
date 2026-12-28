@@ -1,6 +1,6 @@
 ---
 title: "Catar: una nota oficial sobre tecnologías de mejora de la privacidad, y quién decide qué es una garantía «adecuada»"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Privacidad"
 slug: "qatar-ncsa-privacy-advisory"
 summary: "La Agencia Nacional de Ciberseguridad de Catar publicó una nota orientativa sobre tecnologías de mejora de la privacidad, elaborada por su Departamento de Protección de la Privacidad de los Datos Personales."

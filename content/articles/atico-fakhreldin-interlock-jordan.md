@@ -1,6 +1,6 @@
 ---
 title: "Jordania: un grupo de rescate digital afirma haber robado 38 GB a ATICO-Fakhreldin y la empresa no ha dicho nada"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Ransomware"
 slug: "atico-fakhreldin-interlock-jordan"
 summary: "El grupo Interlock anunció el 23 de diciembre que había penetrado en el grupo jordano ATICO-Fakhreldin y se había llevado más de 38 gigabytes de datos, y publicó la afirmación en su propio sitio de filtraciones."

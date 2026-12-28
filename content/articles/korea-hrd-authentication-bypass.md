@@ -1,6 +1,6 @@
 ---
 title: "Corea del Sur: 80.000 usuarios en dos webs públicas de empleo, y el fallo fue un salto de autenticación"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Filtraciones de datos"
 slug: "korea-hrd-authentication-bypass"
 summary: "El Servicio de Desarrollo de Recursos Humanos de Corea, organismo dependiente del Ministerio de Trabajo, anunció el 20 de diciembre que los datos de 80.839 usuarios de sus webs de Estándares Nacionales de Competencia y Banco de Competencias Laborales se habían filtrado tras un ataque externo a los dos sitios."

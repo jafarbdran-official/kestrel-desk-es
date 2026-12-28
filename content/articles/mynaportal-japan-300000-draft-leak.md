@@ -1,6 +1,6 @@
 ---
 title: "Japón: se filtran datos de 300.000 personas de Mynaportal y la mayoría son solicitudes nunca presentadas"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Filtraciones de datos"
 slug: "mynaportal-japan-300000-draft-leak"
 summary: "La Agencia Digital de Japón anunció el 25 de diciembre que los datos de unas 300.000 personas podrían haberse filtrado del portal gubernamental Mynaportal, tras un acceso no autorizado al sistema de solicitudes en línea y al servicio de ventanilla única para constituir empresas."

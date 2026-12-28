@@ -1,6 +1,6 @@
 ---
 title: "Vodafone: lo que se filtró no es una tarjeta sino un número de cuenta y un código de sucursal, y esa es la llave de otro tipo de fraude"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Filtraciones de datos"
 slug: "vodafone-uk-bank-details-breach"
 summary: "Vodafone en Reino Unido dijo el domingo 27 de diciembre que un tercero no autorizado accedió a «información limitada» de algunos de sus clientes en un ataque que la empresa detectó el 22 de diciembre, que retiró de servicio los sistemas afectados de inmediato y que los afectados son menos de 25.000, según el Guardian, Associated Press y BleepingComputer."
