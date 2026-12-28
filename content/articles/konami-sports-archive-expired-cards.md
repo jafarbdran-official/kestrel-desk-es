@@ -3,7 +3,7 @@ title: "Konami: la cifra cayó de 390.000 a 36.000, y el archivo conservó tarje
 date: "2026-12-26"
 category: "Filtraciones de datos"
 slug: "konami-sports-archive-expired-cards"
-summary: "Konami Sports de Japón anunció el 17 de diciembre un acceso no autorizado a su antigua tienda en línea y publicó el 23 de diciembre los resultados de la investigación, diciendo que el número de clientes afectados es de 36.047 registros en lugar de unos 390.000 del primer anuncio, y que se filtraron datos de tarjetas antiguas de 2.774 clientes en lugar de unos 2.800, según el aviso publicado en el "
+summary: "Konami Sports de Japón anunció el 17 de diciembre un acceso no autorizado a su antigua tienda en línea y publicó el 23 de diciembre los resultados de la investigación, diciendo que el número de clientes afectados es de 36.047 registros en lugar de unos 390.000 del primer anuncio, y que se filtraron datos de tarjetas antiguas de 2.774 clientes en lugar de unos 2.800, según el aviso publicado en el…"
 cover: "/assets/covers/konami-sports-archive-expired-cards.webp"
 tags: ["Konami", "Japón", "datos de pago", "retención de datos", "phishing", "tienda en línea"]
 ---

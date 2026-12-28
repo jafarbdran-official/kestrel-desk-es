@@ -3,7 +3,7 @@ title: "Orlando Health: la herramienta de IA no rompió un muro, intentó conven
 date: "2026-12-27"
 category: "Ransomware"
 slug: "orlando-health-ai-helpdesk-attack"
-summary: "La red sanitaria Orlando Health, en Florida, dijo que se defendía de un ciberataque que describió como procedente de una herramienta llamada Artex, descrita como herramienta de intrusión asistida por inteligencia artificial, y que tomó la decisión deliberada de retirar de servicio sistemas informáticos seleccionados la noche del 20 de diciembre para proteger a sus pacientes y su personal, según la"
+summary: "La red sanitaria Orlando Health, en Florida, dijo que se defendía de un ciberataque que describió como procedente de una herramienta llamada Artex, descrita como herramienta de intrusión asistida por inteligencia artificial, y que tomó la decisión deliberada de retirar de servicio sistemas informáticos seleccionados la noche del 20 de diciembre para proteger a sus pacientes y su personal, según la…"
 cover: "/assets/covers/orlando-health-ai-helpdesk-attack.webp"
 tags: ["Orlando Health", "Estados Unidos", "inteligencia artificial", "servicio de asistencia", "sector sanitario", "respuesta a incidentes"]
 ---

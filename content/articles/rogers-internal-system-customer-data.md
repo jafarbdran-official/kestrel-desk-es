@@ -3,7 +3,7 @@ title: "Rogers de Canadá: lo que se filtró no son tarjetas ni contraseñas, si
 date: "2026-12-27"
 category: "Filtraciones de datos"
 slug: "rogers-internal-system-customer-data"
-summary: "Rogers Communications, de Canadá, anunció el sábado 26 de diciembre que había identificado un incidente de ciberseguridad que afecta a algunos de sus clientes de internet y televisión, y que un tercero obtuvo acceso no autorizado a un sistema interno usado por empleados que atienden a clientes en Ontario, Nuevo Brunswick y Terranova y Labrador, según informó Reuters a partir de la empresa y la CBC"
+summary: "Rogers Communications, de Canadá, anunció el sábado 26 de diciembre que había identificado un incidente de ciberseguridad que afecta a algunos de sus clientes de internet y televisión, y que un tercero obtuvo acceso no autorizado a un sistema interno usado por empleados que atienden a clientes en Ontario, Nuevo Brunswick y Terranova y Labrador, según informó Reuters a partir de la empresa y la CBC…"
 cover: "/assets/covers/rogers-internal-system-customer-data.webp"
 tags: ["Rogers", "Canadá", "telecomunicaciones", "sistemas internos", "fraude de identidad", "datos de clientes"]
 ---
