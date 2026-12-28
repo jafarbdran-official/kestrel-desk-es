@@ -2,11 +2,11 @@
 title: "Bélgica: 600.000 expedientes fiscales sustraídos, y la llave era el número de registro nacional"
 date: "2026-12-22"
 updated: "2026-12-28"
-category: "Tecnología"
+category: "Filtraciones de datos"
 slug: "belgica-600000-expedientes-fiscales"
 summary: "El Servicio Público Federal de Finanzas de Bélgica (SPF Finance) anunció el viernes 18 de diciembre que datos personales de unas 600.000 personas fueron robados en un ciberataque ocurrido en los días previos al anuncio, según el comunicado recogido por Euronews y Sudinfo."
 cover: "/assets/covers/belgica-600000-expedientes-fiscales.webp"
-tags: ["Tecnología"]
+tags: ["Filtraciones de datos"]
 ---
 
 Actualización, 28 de diciembre de 2026: el servicio actualizó su comunicado el 23 de diciembre. La aclaración más importante es que lo que los atacantes tenían en muchos expedientes era el propio número del Registro Nacional, de modo que el ataque no reveló identidades nuevas sino que convirtió un número conocido en un nombre y una dirección: el número pasó a ser una llave hacia una persona.El Servicio Público Federal de Finanzas de Bélgica (SPF Finance) anunció el viernes 18 de diciembre que datos personales de unas 600.000 personas fueron robados en un ciberataque ocurrido en los días previos al anuncio, según el comunicado recogido por Euronews y Sudinfo. El servicio dijo que su sistema contiene datos de unos siete millones de personas, y que lo sustraído incluye números de registro nacional, nombres y códigos postales y, en algunos casos, direcciones.
