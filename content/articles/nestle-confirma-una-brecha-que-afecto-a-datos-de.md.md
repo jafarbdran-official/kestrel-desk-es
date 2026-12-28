@@ -1,0 +1,33 @@
+---
+title: "Nestlé confirma una brecha que afectó a datos de empleados, consumidores y socios, y dos grupos compiten por atribuírsela"
+date: "2026-12-13"
+category: "Tecnología"
+slug: "nestle-confirma-una-brecha-que-afecto-a-datos-de"
+summary: "Nestlé, la mayor empresa cotizada de alimentos y bebidas del mundo, confirmó el jueves 10 de diciembre que intrusos llegaron a sus sistemas y obtuvieron información de empleados, consumidores y socios comerciales."
+cover: "/assets/covers/nestle-confirma-una-brecha-que-afecto-a-datos-de.webp"
+tags: ["Tecnología"]
+---
+
+Nestlé, la mayor empresa cotizada de alimentos y bebidas del mundo, confirmó el jueves 10 de diciembre que intrusos llegaron a sus sistemas y obtuvieron información de empleados, consumidores y socios comerciales. La compañía dijo que tomó medidas para contener el incidente con ayuda de expertos externos en ciberseguridad que también apoyan la investigación y la respuesta, y que «nuestras operaciones y nuestra capacidad de atender a clientes y consumidores siguen sin verse afectadas». Notificó a las autoridades pertinentes y a las personas afectadas, pero no reveló cuántas personas fueron afectadas ni cómo entraron los atacantes, no atribuyó el ataque a ningún grupo y no comentó ninguna exigencia de rescate.
+
+El incidente se hizo público el lunes 8 de diciembre, cuando la empresa dijo que investigaba un incidente de ciberseguridad después de que dos grupos de extorsión, Emperador y The Cabal, afirmaran haber vulnerado sus sistemas. Ahí empieza la parte más interesante: los dos grupos dieron versiones distintas de los datos robados, y cada una parece coherente con la otra.
+
+Emperador afirmó haber robado 51 gigabytes de datos en 360.000 archivos, incluidos registros del directorio corporativo, fotografías de empleados, información financiera y datos de clientes, y dijo que había exigido un rescate de 80 millones de dólares. The Cabal afirmó haber obtenido más de 987.000 registros del directorio Microsoft Entra ID de Nestlé, un servicio en la nube que las empresas usan para gestionar las cuentas de empleados y controlar el acceso a sus sistemas. Esos registros, según el grupo, incluyen nombres, datos de contacto, detalles laborales, ubicaciones de oficina e información de cuentas corporativas.
+
+BleepingComputer verificó que las muestras publicadas por ambos grupos contenían registros coincidentes de cuentas de empleados e invitados externos, lo que sugiere una fuente de datos común. Las dos versiones no son por tanto necesariamente contradictorias: puede que los grupos hayan tomado del mismo almacén, que uno haya vendido los datos al otro, o que hayan cooperado y luego se hayan peleado por el reparto. En cualquier caso, dos reclamantes no duplican el daño a la empresa tanto como complican cualquier negociación y debilitan la confianza en cualquier promesa de borrar los datos.
+
+¿Quién es Emperador? Según un informe de Symantec publicado el 9 de diciembre, es una operación de ransomware relativamente nueva, activa al menos desde agosto, que había reclamado más de 60 víctimas a finales de noviembre. Funciona como negocio de ransomware como servicio, y suministra a otros delincuentes programas maliciosos capaces de cifrar archivos corporativos, borrar copias de seguridad y desactivar protecciones de seguridad en sistemas Windows y Linux. Entre sus herramientas hay un malware llamado SystemKiller, creado para desactivar software de seguridad de al menos 30 fabricantes, incluidos Microsoft, CrowdStrike y Kaspersky, aunque no está claro si se usó en el ataque a Nestlé.
+
+Symantec señaló que el ransomware está programado para evitar cifrar sistemas configurados para Rusia, Ucrania y otros 10 países de la antigua Unión Soviética, y evaluó con baja confianza que sus desarrolladores podrían estar en Rusia o en otra parte de la región. Emperador también ha reclamado la autoría de un ataque reciente contra el gigante suizo de materiales de construcción Holcim, que confirmó en noviembre que piratas informáticos obtuvieron acceso no autorizado a algunos de sus datos y robaron información, sin identificar a los autores ni decir si había recibido una exigencia de rescate.
+
+The Cabal es un grupo poco conocido centrado en el robo de datos y la extorsión. A principios de este mes reclamó la autoría de una brecha en la empresa estadounidense de reparto de comida DoorDash, que dijo que los piratas robaron nombres, teléfonos y direcciones de clientes durante un ataque en noviembre, pero no llegaron a datos completos de cuentas bancarias, información de tarjetas de pago ni contraseñas.
+
+¿Qué merece atención aquí? Primero, el ataque apuntó a la capa de identidad, no solo a servidores. Los registros de Entra ID no son archivos corrientes: son la llave que vincula a un empleado con su correo, su almacenamiento y sus aplicaciones. Quien tenga un directorio completo de esos registros puede planificar un fraude muy convincente meses después, usando los nombres de los jefes, las direcciones de correo corporativas y las ubicaciones de las oficinas.
+
+Segundo, la empresa no publicó una cifra de afectados. Eso no es un detalle administrativo: la cifra determina quién debe preocuparse, quién debe cambiar sus contraseñas y quién tiene derecho a una compensación. Nestlé dijo que notificaría directamente a quienes confirmara como afectados, y aconsejó a los consumidores desconfiar de cualquier mensaje que pida credenciales de acceso o información de pago, y evitar enlaces y adjuntos de remitentes desconocidos. Ese consejo, por general que sea, es el único paso disponible para quien aún no sabe si está en la lista.
+
+Tercero, la extorsión ya no requiere paralizar una empresa. Nada en este incidente menciona sistemas de producción cifrados ni fábricas detenidas, y sin embargo robar un solo directorio de identidad basta para crear una crisis. Ese es el cambio que las empresas pequeñas y medianas deberían temer más que las grandes: el valor de los datos no se mide por el tamaño de la empresa, sino por la suplantación y el fraude que permite después.
+
+Nestlé emplea a unas 271.000 personas, opera 335 fábricas en 75 países, vende en 185 mercados y declaró ventas de más de 107.000 millones de dólares y un beneficio neto de 10.900 millones en 2025. La escala explica la atención, pero no la brecha; el problema en las grandes empresas no suele ser una muralla exterior débil sino una superficie interior amplia: miles de cuentas, cientos de proveedores y permisos acumulados a través de adquisiciones sucesivas.
+
+Traducción automática del original; no revisada por un editor humano. La edición en árabe es la versión de referencia.

@@ -1,0 +1,29 @@
+---
+title: "Veintidós fallos en un solo día: qué significa que el catálogo de vulnerabilidades explotadas se llene de fallos de hace cuatro años"
+date: "2026-12-16"
+category: "Vulnerabilidades"
+slug: "veintidos-fallos-en-un-solo-dia-que-significa-que-el"
+summary: "El 16 de diciembre, la Agencia de Ciberseguridad e Infraestructura de Estados Unidos anunció que había añadido 22 vulnerabilidades a su catálogo de vulnerabilidades con explotación conocida, «basándose en pruebas de explotación activa», según el aviso publicado en su sitio."
+cover: "/assets/covers/veintidos-fallos-en-un-solo-dia-que-significa-que-el.webp"
+tags: ["Tecnología", "Vulnerabilidades"]
+---
+
+El 16 de diciembre, la Agencia de Ciberseguridad e Infraestructura de Estados Unidos anunció que había añadido 22 vulnerabilidades a su catálogo de vulnerabilidades con explotación conocida, «basándose en pruebas de explotación activa», según el aviso publicado en su sitio. La lista merece lectura: un fallo en cortafuegos Zyxel de 2022, dos en productos de Apple del mismo año, uno en Apache Tomcat de 2023, uno en Chromium de 2024, uno en Apache HTTP Server del mismo año, uno en Grafana, uno en Argo CD, uno en Liferay, junto a fallos más recientes, incluido uno en ONLYOFFICE explotado como día cero.
+
+Este anuncio se diferencia de los avisos de la semana pasada no solo en el número sino en la composición. Las listas anteriores traían fallos publicados en días, y la pregunta era si parchear esa noche. Esta trae fallos que tienen años, algunos en productos que todo ingeniero de redes conoce, y aun así el catálogo dice que se están explotando en 2026. Eso significa que hay sistemas todavía con versiones viejas, que quien los explota lo sabe, y que la corrección nunca fue técnicamente complicada.
+
+La condición técnica que hace explotable hoy un fallo viejo es simple e incómoda: el software que no se actualiza se queda como está, y una vulnerabilidad no caduca con el tiempo. Sigue abierta hasta que alguien la cierra. Los cortafuegos y los equipos de borde son los más expuestos a este olvido, porque nadie los toca mientras funcionan, porque actualizarlos exige una ventana de mantenimiento y porque nadie tiene una lista completa de ellos. Cuando un fallo de 2022 entra en el catálogo en 2026, el mensaje no es que haya un ataque nuevo, sino que hay activos olvidados.
+
+El grupo que se cree a salvo es el primero en peligro: la organización que dice no usar productos viejos. La lista no describe productos raros sino Apache, Tomcat, cortafuegos y herramientas de despliegue, componentes presentes en casi cualquier entorno, normalmente en sus bordes y no en su centro: una pasarela antigua hacia un servicio interno, una instancia de prueba nunca borrada, un equipo de sucursal que nadie visita. Esos bordes son lo que nunca aparece en un inventario construido de memoria.
+
+Una nota sobre la mezcla de productos. La lista contiene un cortafuegos, un servidor web, una herramienta de despliegue, una plataforma de analítica, una suite de oficina y una plataforma de gestión de contenidos. Esa mezcla no es casual: todos son componentes que están en el límite entre la red y el mundo, o que sirven para administrar entornos enteros. Explotarlos le da a un atacante no un punto de apoyo en una máquina sino un lugar en un punto por el que todos pasan, y eso explica por qué siguen en el catálogo años después de ser divulgados.
+
+Se puede añadir una cuestión de gobernanza. El catálogo es una herramienta para obligar a las agencias federales estadounidenses, pero en la práctica se ha convertido en una referencia global, porque empresas e instituciones de otros países lo usan como señal de lo que se explota. Eso crea una situación extraña: un documento interno de una autoridad se convierte en estándar para organismos que no le responden, y se lee como si fuera vinculante. Una organización en otro país puede acabar siendo juzgada contra un estándar que nunca aceptó, y ese debate no ha empezado.
+
+La decisión para una organización no es solo sobre parchear, porque la propia agencia añadió una condición más importante: las agencias deben comprobar si un atacante comprometió el sistema antes de aplicar el parche, según la descripción que hace el aviso de la directiva operativa vinculante para las agencias federales. Esa condición es la diferencia entre una organización que cierra la puerta y una que cierra la puerta y registra la casa. Un fallo explotado durante semanas no desaparece con una actualización, y quien entró puede haber dejado algo que la sobrevive.
+
+El lado de la capacidad merece una pausa, porque 22 fallos en un día no es solo un evento de seguridad sino uno operativo. Cada fallo exige identificar sus activos, probar la actualización, programar una ventana y escribir documentación. Hacerlo 22 veces en un día solo es posible para una organización con un inventario exacto y un despliegue automatizado. Una que trabaja con hojas de cálculo manuales simplemente no terminará, y sus prioridades las fijará la voz más alta y no la exposición real.
+
+Lo que el aviso no dice debe decirse: no se nombra a ningún actor para ninguna de estas explotaciones, no hay cifras de víctimas y no hay explicación de por qué este número llegó en un solo día. Lo establecido es que se añadieron 22 fallos, que algunos tienen años, que la agencia pide a sus agencias buscar señales de compromiso antes de parchear, y que la pregunta que decide si esto es una historia pasajera no es el recuento sino cuántos sistemas seguirán sin parchear dentro de una semana. Por eso la pregunta práctica después de este día no es qué fallos parchear, sino quién tiene la lista completa de sus activos.
+
+Más en este sitio: la clave de firma robada en vCenter, la brecha de la plataforma Yotpo y la filtración de Yodobashi.

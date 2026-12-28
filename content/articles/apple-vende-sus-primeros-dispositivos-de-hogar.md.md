@@ -1,0 +1,39 @@
+---
+title: "Apple vende sus primeros dispositivos de hogar fabricados por otras empresas: una cerradura, una cámara y datos que Apple no puede leer"
+date: "2026-12-18"
+category: "Tecnología"
+slug: "apple-vende-sus-primeros-dispositivos-de-hogar"
+summary: "El 16 de diciembre Apple dijo que su Apple Home Collection estaba disponible para comprar en tiendas Apple Store, en la tienda en línea y en la app Apple Store, en regiones selectas. La colección no la fabrica Apple: se diseñó en colaboración con LG Electronics y Schneider Electric, e incluye un videoportero, una cámara interior, una cámara exterior, una cámara con foco, una cerradura inteligente, un termostato…"
+cover: "/assets/covers/apple-vende-sus-primeros-dispositivos-de-hogar.webp"
+tags: ["Tecnología"]
+---
+
+El 16 de diciembre Apple dijo que su Apple Home Collection estaba disponible para comprar en tiendas Apple Store, en la tienda en línea y en la app Apple Store, en regiones selectas. La colección no la fabrica Apple: se diseñó en colaboración con LG Electronics y Schneider Electric, e incluye un videoportero, una cámara interior, una cámara exterior, una cámara con foco, una cerradura inteligente, un termostato inteligente y un sensor de temperatura. Es la primera entrada de Apple en el mercado de seguridad del hogar con su propia marca y su propia app, con hardware que lleva los nombres de otras dos empresas.
+
+El videoportero de LG lleva dos cámaras que muestran dos vistas a la vez: una frontal 2.5K para el visitante y una inferior full HD para paquetes, con foco integrado y un timbre que suena en HomePod y HomeView. La cámara interior está construida en torno a la privacidad en la descripción oficial: se inclina al subir y bajar cuando alguien consulta, y vuelve a su posición y deja de vigilar en cuanto el primer miembro del hogar regresa, y puede moverse a mano o desde la app Casa. La cámara exterior ofrece visión nocturna en color con poca luz e instalación propia, y la cámara con foco usa dos focos adaptativos que se encienden al detectar movimiento. La cerradura inteligente admite apertura sin manos con una llave de casa en el monedero de Apple, detectando un iPhone o Apple Watch compatible al acercarse. La instalación se hace con un toque con un iPhone, y los datos de la app Casa están cifrados de extremo a extremo en iCloud, según Apple, de modo que ni Apple ni LG ni Schneider pueden acceder a ellos.
+
+La primera pregunta que se hace un lector es por qué Apple vende una cámara que no fabricó. La respuesta está en el modelo que la empresa sigue desde hace años. Apple no quiere hacerlo todo; quiere ser la capa por la que pasa cada dispositivo: la app, la instalación, el cifrado, los permisos, la suscripción. Cuando LG hace la cerradura y Schneider el termostato, Apple obtiene el mercado sin fábrica, y ambos socios acceden a millones de usuarios de iPhone. El modelo es conocido por CarPlay y por la app Salud, donde Apple es la interfaz y otros aportan los datos.
+
+El modelo tiene un coste que paga el comprador. Cuando la cerradura falla, LG es la primera parte responsable, LG emite la actualización de seguridad, y la política de privacidad se reparte entre dos y quizá tres empresas. Un comprador que eligió el dispositivo porque lleva el nombre de Apple puede suponer que Apple lo repara y lo actualiza. Lo que Apple garantiza en realidad es que el dispositivo funciona con la app Casa y cumple sus requisitos, y que los datos de la app están cifrados, no que el hardware esté libre de fallas.
+
+### Qué significa el cifrado de extremo a extremo y qué no
+
+La frase más importante del anuncio es que los datos de la app Casa están cifrados de extremo a extremo en iCloud. En la práctica eso significa que los clips e imágenes que llegan a la nube no pueden ser descifrados por Apple, por LG ni por Schneider, y que un tercero que pida a Apple esos datos no los obtendrá como obtendría copias de seguridad sin cifrar. Es una diferencia real entre una cámara cuyo metraje llega a un servidor que un empleado podría abrir y una cámara cuya llave no tiene nadie más.
+
+Pero el cifrado de extremo a extremo protege los datos en tránsito y en reposo en la nube. No protege la cámara. Si la cuenta de la cámara en la red doméstica usa una contraseña por defecto, o si el firmware del dispositivo es viejo y lleva una falla conocida, el cifrado en la nube no detendrá a quien ya está dentro de la red local. Y cualquier función que dependa del análisis de imágenes por IA necesita un lugar donde procesarlas: si el análisis corre en el dispositivo o en un HomePod, el metraje no sale de casa; si corre en la nube, la pregunta de quién ve el primer fotograma sigue siendo justa aun con cifrado, porque el cifrado protege los datos de quien los guarda, no de quien los procesa.
+
+### Una cámara en casa: preguntas antes de comprar
+
+Antes del precio y de las especificaciones, quien pone una cámara en casa tiene preguntas que un comunicado rara vez responde. ¿Quién puede ver la señal en directo? ¿Se graba todo o solo cuando hay movimiento? ¿Cuántos días se guardan los clips? ¿Se puede compartir la señal con otro miembro de la familia, y se puede retirar ese acceso después? ¿Qué pasa cuando viene un técnico o un invitado, y quién le avisa que la cámara está encendida? ¿Se puede vincular la cámara a una aseguradora o a un tercero, y quién acepta eso? ¿Y hay un periodo declarado de actualizaciones de seguridad, porque una cámara sin parches durante cinco años se convierte en un dispositivo viejo sentado en la red doméstica?
+
+Estas preguntas no son solo de Apple, pero que Apple entre al mercado con una promesa de privacidad eleva el estándar de lo que el comprador debería exigir. Quien paga por «datos que nadie puede ver» tiene derecho a saber dónde se procesan, quién tiene la llave y qué pasa cuando alguien pide esos datos a la empresa.
+
+El mercado de cámaras de seguridad doméstica ha pertenecido a Ring, Nest, Arlo y otros, la mayoría construidos sobre suscripciones mensuales y servicios de análisis. La entrada de Apple con dos socios industriales mueve la competencia del número de funciones a la promesa de privacidad e integración con el iPhone. Pero la frase que lo decide todo en el anuncio es «en regiones selectas». Apple no dijo qué regiones, no dio precios fuera de Estados Unidos y no dio fecha para otros mercados. En la práctica, un comprador en la región árabe no encontrará estos dispositivos en un estante cercano en las próximas semanas, y quien importe uno necesita comprobar el soporte de idioma, la garantía y el servicio.
+
+El anuncio no lleva precio por dispositivo, ni detalle sobre la suscripción de almacenamiento, ni una palabra sobre el soporte de Matter, el estándar que permite que una app controle dispositivos de distintos fabricantes, ni una declaración sobre cuánto tiempo habrá soporte de software. Apple tampoco dice que los dispositivos estén disponibles en Oriente Medio. No son detalles menores: el periodo de soporte decide la vida útil de un dispositivo de seguridad, y el soporte de Matter decide si seguirá funcionando si cambias de teléfono o de plataforma años después.
+
+Quien considere una cámara nueva, de esta colección o de cualquier otra, hace cinco cosas antes de pagar: decidir quién necesita de verdad ver la señal, exigir cifrado completo de las grabaciones, averiguar cuánto se guardan los clips y quién puede borrarlos, preguntar por escrito cuánto durarán las actualizaciones de seguridad, y cambiar las contraseñas de la red y del dispositivo el primer día. La empresa que fabrica el dispositivo importa, pero importa más quién tiene la llave y quién la actualiza dentro de un año.
+
+Más en este sitio: el intento ruso contra cuentas de Signal, las refinerías de Orlen y los bancos coreanos.
+
+También en árabe: النسخة العربية · y en inglés: English version.

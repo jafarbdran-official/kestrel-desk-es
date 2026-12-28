@@ -1,0 +1,39 @@
+---
+title: "Una herramienta de analítica que llevaba un expediente médico: la brecha de Leafwell empieza con una copia fuera de los controles del historial clínico"
+date: "2026-12-19"
+category: "Tecnología"
+slug: "una-herramienta-de-analitica-que"
+summary: "El 18 de diciembre, Leafwell dijo en un comunicado difundido por PR Newswire que había comenzado a notificar a las personas afectadas por un incidente de seguridad, tras descubrir el 10 de septiembre que un tercero no autorizado había explotado una vulnerabilidad en Metabase, una aplicación de analítica de datos de un proveedor externo que la empresa usa en sus operaciones."
+cover: "/assets/covers/una-herramienta-de-analitica-que.webp"
+tags: ["Tecnología"]
+---
+
+El 18 de diciembre, Leafwell dijo en un comunicado difundido por PR Newswire que había comenzado a notificar a las personas afectadas por un incidente de seguridad, tras descubrir el 10 de septiembre que un tercero no autorizado había explotado una vulnerabilidad en Metabase, una aplicación de analítica de datos de un proveedor externo que la empresa usa en sus operaciones. Dijo que la investigación mostró que el tercero no autorizado obtuvo datos del entorno Metabase de Leafwell el 10 de agosto, y que el 19 de octubre determinó que esos datos contenían información personal e información de salud protegida.
+
+Leafwell no gestiona clínicas con su propio nombre; presta servicios administrativos y tecnológicos a consultas que operan con otros nombres, y el comunicado nombró a tres de ellas. Ese detalle importa porque el paciente que recibe el aviso puede no haber oído nunca de Leafwell, puede haber tratado con una consulta pequeña con un nombre local, y puede suponer que sus datos están solo allí. El grupo que cree estar lejos porque no conoce la empresa es el primero que debería leer el comunicado.
+
+El segundo grupo es el que supone que el expediente médico está encerrado en el sistema del hospital. Las herramientas de analítica no son decoración administrativa; necesitan leer directamente de las bases de datos del negocio para producir sus informes, lo que significa que tienen una cuenta con acceso de lectura a datos de pacientes. Cuando la herramienta se ve comprometida, no necesariamente se golpea el original sino la copia construida para informar, y esa copia normalmente no está sujeta a los mismos controles que el expediente, ni al mismo registro de accesos, ni entra en la misma evaluación de impacto de privacidad.
+
+El comunicado dijo que la información potencialmente afectada incluye nombres, fechas de nacimiento, números de Seguro Social, números de permiso de conducir, información médica, correos electrónicos y contraseñas de cuentas. La presencia de contraseñas merece una pausa, porque cambia el tipo de incidente: de identidad robada a acceso robado. Quien obtiene la contraseña de una cuenta en un sistema de salud puede no necesitar hacerse pasar por el paciente; puede entrar como él, y ese es un daño distinto que la vigilancia de crédito no cubre.
+
+El comunicado añadió que la empresa informó del incidente a las autoridades federales, reforzó la seguridad en su entorno Metabase, comenzó a notificar el 17 de diciembre por correo electrónico o postal, y ofrece vigilancia de crédito y asistencia contra el fraude a través de TransUnion a quienes se vieron afectados por números de Seguro Social o de permiso de conducir, con un centro de llamadas dedicado.
+
+Según una revisión de las notificaciones presentadas a los fiscales generales de varios estados, el número de afectados llegó a 441.079 personas, incluidas 42.511 en Massachusetts y 9.200 en Texas, y las notificaciones mencionan también números de pasaporte y direcciones postales, con la ventana de la brecha registrada entre el 10 y el 11 de agosto. Son las notificaciones oficiales y no el comunicado, y la diferencia entre las dos fuentes debe decirse, porque la empresa no anunció ninguna cifra en su comunicado.
+
+La cronología es la parte más importante de este incidente: brecha el 10 de agosto, descubrimiento el 10 de septiembre, determinación de que los datos incluían información de salud el 19 de octubre, notificación el 17 de diciembre. Son unos 129 días entre la ventana de la brecha y la fecha de notificación en algunas presentaciones. El periodo no es prueba de negligencia, porque revisar datos mezclados lleva tiempo, pero significa que los pacientes vivieron cuatro meses sin saber que sus expedientes estaban en otro sitio.
+
+La decisión que necesita un paciente afectado se reduce a tres pasos. Primero, entender qué se expuso realmente: nombre, fecha de nacimiento, número de Seguro Social e información médica, una combinación suficiente para suplantar a alguien en cualquier clínica nueva. Segundo, pedir al proveedor que usa un registro de su información médica, para confirmar que no hay visitas ni recetas que no pidió, porque esa es la única detección real del robo de identidad médica. Tercero, cambiar la contraseña si tiene cuenta en cualquier portal de salud vinculado, y usar una distinta para cada uno, porque la lista misma dice que las contraseñas estaban en los datos.
+
+La decisión que necesita un responsable de seguridad en una organización sanitaria más grande es más difícil. Debe inventariar toda herramienta de analítica o informes que tenga una cuenta de lectura sobre datos de pacientes, y preguntar de cada una: ¿necesita de verdad nombres y números de Seguro Social, o le bastan identificadores seudónimos? Y debe determinar quién vigila el registro de accesos de esa herramienta, porque una herramienta que nadie vigila se convierte en una segunda copia del expediente médico sin la protección del expediente médico.
+
+Hay una lección sobre la naturaleza de la falla. El comunicado dice que la vulnerabilidad estaba en Metabase, y no da su número, su versión ni la forma de explotación. Esa omisión no es un detalle periodístico sino un problema práctico para toda otra organización que use la misma herramienta: quien lee el comunicado no puede saber si está expuesto, qué versión parchear o qué buscar en sus registros. Una empresa que publica un comunicado sin esos detalles protege su reputación y no al sector.
+
+El segundo grupo olvidado son las consultas pequeñas que contrataron con la empresa. No tienen equipo de seguridad, no saben que una herramienta de analítica puede llevar expedientes de pacientes, y no participaron en una decisión técnica tomada en otra empresa. Cuando ocurre la brecha, el paciente queda entre una consulta que dice que el responsable es el proveedor y un proveedor que dice que la consulta es el responsable del tratamiento.
+
+El ángulo de la notificación merece una pausa. El comunicado salió el 18, la notificación empezó el 17 y las presentaciones estatales aparecieron el mismo día. Es un momento preciso desde el punto de vista del cumplimiento, pero también significa que el aviso llegó a la gente antes de que supiera si sus datos se habían usado, porque la empresa dijo que no tiene motivo para creer que la información fue mal utilizada. Es una formulación legalmente correcta y prácticamente de poca utilidad.
+
+Lo que sigue siendo desconocido debe decirse: qué vulnerabilidad de Metabase se explotó, si se usaron las contraseñas filtradas, cuántas consultas fueron realmente afectadas y si los reguladores abrirán una investigación por el retraso en la notificación. Lo establecido es que una herramienta de analítica en una empresa de servicios administrativos llevaba números de Seguro Social, expedientes de pacientes y contraseñas, que la intrusión duró al menos un día, y que el camino de la brecha al aviso tomó cuatro meses.
+
+Más en este sitio: Quest Diagnostics y 2,45 millones, Bunnings y setenta mil registros y el contrato que terminó en octubre.
+
+También en árabe: النسخة العربية · y en inglés: English version.

@@ -1,0 +1,31 @@
+---
+title: "Australia en dos semanas: más de veinte empresas y dos departamentos de gobierno vulnerados, y los datos de decenas de millones de clientes a la venta"
+date: "2026-12-13"
+category: "Tecnología"
+slug: "australia-en-dos-semanas-mas-de-veinte-empresas-y-dos"
+summary: "En dos semanas Australia ha sufrido la oleada de brechas más amplia de su historia digital: más de veinte empresas y dos departamentos de gobierno, con datos personales de decenas de millones de personas expuestos."
+cover: "/assets/covers/australia-en-dos-semanas-mas-de-veinte-empresas-y-dos.webp"
+tags: ["Tecnología"]
+---
+
+En dos semanas Australia ha sufrido la oleada de brechas más amplia de su historia digital: más de veinte empresas y dos departamentos de gobierno, con datos personales de decenas de millones de personas expuestos. Un recuento elaborado por The Guardian y publicado el 11 de diciembre incluye a Woolworths, Big W, Endeavour Group, propietario de Dan Murphy's y BWS, Australia Post, Bunnings, el National Australia Bank, el grupo de fertilidad Monash IVF, 4WD Supacentre, Boost Juice, TFE Hotels, Crown Resorts, McPherson's, Regis, Estia, PetSure, Cabrini, Megaport, DoorDash, Chemist Warehouse, el departamento federal del fiscal general y el departamento de justicia de Queensland.
+
+La serie empezó el 4 de diciembre, cuando Woolworths dijo que intrusos habían hackeado su base de datos de clientes y que los datos personales de hasta 14 millones de clientes australianos, incluidos miembros de Everyday Rewards, podrían haber quedado expuestos. La consejera delegada del grupo, Amanda Bardwell, dijo a los periodistas que el equipo tecnológico había identificado «cierta actividad inusual» en sus sistemas. Woolworths no fue la primera en informar: la cadena de licores Dan Murphy's, el servicio de reparto DoorDash y el grupo Monash IVF ya habían comunicado incidentes anteriores.
+
+Monash IVF dijo a la bolsa australiana que hubo «acceso no autorizado material» a información personal el 1 y 2 de diciembre, incluidos datos de salud y tratamiento, números de Medicare y cuentas bancarias. Es la categoría más peligrosa de la lista, porque filtrar detalles de tratamientos de fertilidad no se arregla cambiando una contraseña, y puede usarse para chantajear o discriminar durante décadas.
+
+El 7 de diciembre se subieron a la dark web registros que supuestamente contienen correos y teléfonos de millones de clientes de Woolworths, y quien los publicó pedía entre 100.000 y 200.000 dólares por la información robada. Un portavoz de Woolworths dijo que la empresa había «identificado que se ha publicado en línea una muestra de datos que se afirma que se relacionan con nuestros clientes» y que esos datos no habían sido verificados. Al día siguiente Woolworths cerró sus servicios de compra en línea tras un segundo ataque, un detalle que importa: la primera brecha no fue un hecho aislado sino el comienzo de una secuencia.
+
+Australia Post dijo ese mismo día que los datos personales de 5 millones de clientes y 335.000 empleados actuales y antiguos se habían visto afectados en un incidente aparte, incluidos nombres, direcciones y correos electrónicos. En Woolworths el daño fue más allá de la web: se vieron afectados sistemas internos, desde el circuito cerrado de televisión y el etiquetado de productos hasta la distribución y el registro de temperatura de los pollos asados. Esos pequeños detalles explican por qué las brechas cuestan más de lo que parecen desde fuera: la empresa no solo pierde datos sino la capacidad de operar con normalidad.
+
+El 10 de diciembre Wesfarmers, matriz de Bunnings, informó a la bolsa de que 70.000 registros de clientes y proveedores habían sido consultados en un incidente de ciberseguridad. El gobierno de Queensland confirmó que un actor malicioso podría haber obtenido información tras un incidente contra el departamento de justicia del estado, sin detalles sobre la cantidad ni el tipo de datos. La tienda de equipamiento exterior 4WD Supacentre dijo que los ciberdelincuentes podrían haber capturado datos de pago de algunos clientes entre el 30 de noviembre y el 9 de diciembre, y que había sustituido su web de compras tras conocer el incidente el lunes.
+
+También el 10 de diciembre, las principales firmas financieras fueron convocadas a una reunión de emergencia con la Dirección de Señales de Australia. El gobierno federal pidió a la población que se protegiera en una nueva era de brechas «constantes», una frase ante la que vale la pena detenerse: las autoridades ya no describen incidentes excepcionales sino una condición permanente.
+
+La lista incluye además a los proveedores de atención a mayores Regis y Estia, centros de salud como Cabrini, una aseguradora de mascotas como PetSure, un proveedor de servicios en la nube como Megaport y grandes cadenas minoristas como Chemist Warehouse. Lo que estos sectores comparten es que guardan datos sensibles y no se consideran merecedores de una ciberguerra. Eso es justamente lo que los hace blancos fáciles: presupuestos de seguridad menores que los de un banco, y datos igual de valiosos.
+
+Para un lector árabe la lección útil de esta oleada es la acumulación, no el recuento. Cada empresa de la lista tenía parte de un retrato: una dirección, un teléfono, una fecha de nacimiento, un número de seguro de salud, los últimos cuatro dígitos de una tarjeta. Quien reúne esas piezas de varias brechas puede construir una suplantación convincente de la víctima ante un banco o una operadora de telefonía sin entrar en nada por su cuenta. Por eso la verificación en dos pasos, cambiar la contraseña tras cada aviso y vigilar las cuentas bancarias son medidas prácticas y no consejos generales.
+
+Una nota sobre las cifras: los periódicos discrepan sobre cuántas organizaciones quedaron afectadas, entre «15 empresas y un departamento de gobierno» en el recuento del jueves y «20 empresas y dos departamentos» en el del viernes, y «18 empresas» en el recuento de SmartCompany. La diferencia existe porque algunos incidentes se anunciaron mientras se preparaban los reportajes y algunas empresas no han confirmado la escala. Las cifras anteriores son las que dan The Guardian y SmartCompany.
+
+Traducción automática del original; no revisada por un editor humano. La edición en árabe es la versión de referencia.

@@ -1,0 +1,35 @@
+---
+title: "ServiceNow: escapar del sandbox significa que la plataforma de la empresa se convirtió en un servidor para quien lo pida"
+date: "2026-12-19"
+category: "Vulnerabilidades"
+slug: "servicenow-escapar-del-sandbox-significa-que-la"
+summary: "El 17 de diciembre, ServiceNow publicó tres avisos de vulnerabilidades en su plataforma de inteligencia artificial, uno de ellos con una puntuación de 9,3 sobre 10, y dijo que había «observado una explotación limitada» antes del parche, y que los clientes identificados como afectados fueron notificados directamente, según el registro de la vulnerabilidad publicado por la propia empresa como autoridad de numeración…"
+cover: "/assets/covers/servicenow-escapar-del-sandbox-significa-que-la.webp"
+tags: ["Tecnología", "Vulnerabilidades"]
+---
+
+El 17 de diciembre, ServiceNow publicó tres avisos de vulnerabilidades en su plataforma de inteligencia artificial, uno de ellos con una puntuación de 9,3 sobre 10, y dijo que había «observado una explotación limitada» antes del parche, y que los clientes identificados como afectados fueron notificados directamente, según el registro de la vulnerabilidad publicado por la propia empresa como autoridad de numeración, y lo recogido por The Hacker News al día siguiente. La vulnerabilidad lleva el número CVE-2026-138442, su clasificación técnica es «escape del sandbox», y significa que un usuario sin cuenta puede superar las restricciones del sandbox y ejecutar código en la versión afectada.
+
+La condición técnica que lo hizo posible merece entenderse antes que nada. Las plataformas de trabajo de bajo código funcionan con un principio: el cliente escribe pequeños scripts dentro de la plataforma para personalizar un flujo de trabajo o un cálculo, y la plataforma los ejecuta en un entorno aislado para que ese script no alcance lo que no le corresponde. El sandbox no es una función añadida, es la condición que permite dejar a miles de clientes escribir código sobre la misma infraestructura.
+
+La clasificación de la vulnerabilidad en MITRE aclara de dónde vino el fallo: «uso de una entrada controlada externamente para seleccionar clases o código», es decir reflexión insegura. Eso significa que el problema no está en el código escrito sino en el camino por el que pasa la entrada hasta que el sistema decide qué clase cargar. Quien controla esa elección puede pedir que se cargue lo que no estaba previsto, y cuando eso ocurre dentro de un entorno que se supone aislado, la pregunta es: aislado de qué.
+
+La respuesta práctica a esa pregunta es lo que hace peligrosa la vulnerabilidad. La versión sobre la que corre la plataforma no es una aplicación separada, es el lugar donde se guardan los tiques de soporte, los flujos de aprobación, los datos de empleados y a veces integraciones con otros sistemas cuyas claves llevan. El sandbox separa «un script del cliente» de «los datos del propio cliente»; cuando se escapa de él, no queda separación.
+
+La empresa dijo que emitió la actualización para las versiones alojadas en ella, y que la entregó a sus socios y a los clientes que gestionan sus propias versiones, e invitó a estos a aplicar la actualización o a subir a una versión parcheada. Aquí aparece la diferencia práctica entre los dos tipos de cliente: quien trabaja sobre una versión alojada en la empresa recibió el parche sin hacer nada, y quien gestiona su propia versión no recibió más que un aviso. El grupo que cree que «el proveedor se encarga de la seguridad» es el segundo en este caso, y es el que debe leer la tabla y no la noticia.
+
+Los tres avisos no eran sobre una sola vulnerabilidad, y eso también merece atención. Junto a la crítica, la empresa parcheó una vulnerabilidad de control de acceso con 6,9 que en ciertas condiciones permite crear, modificar o borrar datos de la versión con una autoridad que excede lo previsto, y otra con 8,7 en la conversión de texto enriquecido que permite ejecutar contenido textual en el navegador de otro usuario que visita una página afectada. La segunda es la más peligrosa en uso práctico después de la primera, porque actúa sobre el usuario y no sobre el servidor: un empleado abre un enlace y se convierte en una sesión.
+
+La empresa no dijo cuándo empezó la explotación, ni cuántas organizaciones fueron afectadas, ni si los intentos tuvieron éxito. Esa laguna no es un detalle periodístico en un incidente de este tipo, porque el cliente que lee «explotación limitada» no sabe si está dentro de «lo limitado». La misma fórmula, «número limitado», se repitió esta semana en otros incidentes, y es una fórmula que protege al proveedor más de lo que sirve al cliente.
+
+La decisión que necesita el cliente se resume en cuatro pasos. El primero, saber qué tipo de versión tiene: alojada o gestionada por él, y luego verificar el número de parche y no la fecha de la última actualización. El segundo, el más importante, suponer que toda plataforma que permite código del cliente ha estado expuesta alguna vez a algo, y que el parche cierra el camino y no borra el rastro, así que hay que buscar tareas, scripts o usuarios que nadie conocía. El tercero, rotar las claves que la plataforma lleva hacia otros sistemas, porque escapar del sandbox significa alcanzar lo que la plataforma conoce. El cuarto, revisar quién puede escribir código en la plataforma en primer lugar, porque cada autor de código es una fuente de entrada.
+
+Hay una lección sobre la puntuación. La nota 9,3 aquí está calculada con el estándar de la versión cuatro, y no se compara directamente con las notas de la versión tres que se publican en la mayoría de los avisos, y eso hace que algunos lectores crean que el número es menor que el clásico 10. La conclusión es que el número es un indicador y no un veredicto: una vulnerabilidad que permite ejecutar código sin cuenta en una plataforma que guarda datos de la empresa está en lo más alto de lo posible, sea cual sea el número impreso.
+
+El grupo que cree estar a salvo es la organización que no considera su plataforma «un sistema crítico» sino una herramienta de flujo de trabajo. Una plataforma que guarda tiques, aprobaciones y datos de empleados es en realidad el registro de operaciones de la empresa, y muchas organizaciones no la incluyen en el alcance del parcheo de emergencia porque no es «el servidor». El incidente dice que al atacante no le importa tu clasificación interna.
+
+Lo que sigue siendo desconocido: cuántas versiones fueron afectadas, si salieron datos y quién explotó la vulnerabilidad. Lo establecido es que una empresa grande parcheó un escape de sandbox en una plataforma que guarda el código de sus clientes, que dijo que la explotación fue limitada antes del parche, y que los clientes que gestionan sus propias versiones no obtuvieron más que un aviso. Eso basta para que cada cliente empiece por un inventario: qué versión tengo, quién la parchea y cuándo fue la última vez que lo verifiqué.
+
+Más en este sitio: las 22 fallas de CISA, la falla Cisco con nota 10 y la falla IIS2Bleed.
+
+También en árabe: النسخة العربية.

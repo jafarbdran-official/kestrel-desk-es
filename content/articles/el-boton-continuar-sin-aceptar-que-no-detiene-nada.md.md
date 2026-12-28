@@ -1,0 +1,37 @@
+---
+title: "El botón «continuar sin aceptar» que no detiene nada: siete millones de euros a Fnac Darty"
+date: "2026-12-20"
+category: "Privacidad"
+slug: "el-boton-continuar-sin-aceptar-que-no-detiene-nada"
+summary: "El 22 de octubre pasado, la autoridad francesa de protección de datos, la CNIL, impuso una multa de siete millones de euros a las empresas Fnac Darty Participations et Services y Fnac Direct, seis millones a la primera y uno a la segunda, por infringir las reglas de rastreo en su aplicación móvil, y publicó su decisión el 29 del mismo mes, según su comunicado oficial y un análisis del centro jurídico iridik…"
+cover: "/assets/covers/el-boton-continuar-sin-aceptar-que-no-detiene-nada.webp"
+tags: ["Tecnología", "Privacidad"]
+---
+
+El 22 de octubre pasado, la autoridad francesa de protección de datos, la CNIL, impuso una multa de siete millones de euros a las empresas Fnac Darty Participations et Services y Fnac Direct, seis millones a la primera y uno a la segunda, por infringir las reglas de rastreo en su aplicación móvil, y publicó su decisión el 29 del mismo mes, según su comunicado oficial y un análisis del centro jurídico iridik publicado el 18 de diciembre.
+
+El hecho que describe la decisión es simple e inquietante a la vez. Tras una denuncia de la asociación None of Your Business, la autoridad inspeccionó en marzo de 2024 la aplicación móvil y concluyó que la aplicación usaba un rastreador que los usuarios no habían aceptado, y que recogía el historial de navegación, el historial de búsqueda y el historial de compras para mostrar recomendaciones de productos y entrenar el algoritmo de recomendación. Y lo más importante: se enviaban solicitudes a través de una interfaz de programación a un dominio de un tercero, con un identificador que Fnac había asignado al usuario y datos de su actividad, entre ellos los productos que había visto.
+
+La frase que define el tipo de infracción es que eso ocurrió «incluso después de pulsar el botón continuar sin aceptar». Es decir, la aplicación ofreció al usuario una opción, registró su elección y luego actuó como si no hubiera ocurrido. Eso es más grave que la ausencia de opción, porque la opción da al usuario una sensación de control que nada respalda, y hace que la recogida de datos parezca consentida.
+
+La condición técnica que lo permitió es la separación entre la interfaz y la solicitud. El botón está en la capa de presentación, la solicitud sale de otra capa, y nada obliga a la segunda a leer la decisión de la primera. Cuando el estado del consentimiento no se guarda en un solo lugar que lea todo el que envía una solicitud, el consentimiento se convierte en una forma en la pantalla y no en una restricción en el sistema. Eso es lo que la autoridad describió como ignorar la elección expresada.
+
+La autoridad rechazó dos argumentos de las empresas. El primero, que consideraban el rastreador una ayuda a la navegación necesaria para el servicio, a lo que la autoridad respondió que un rastreador con fines múltiples no queda exento del consentimiento salvo que ninguno de sus fines lo necesite, y que los productos «similares» estaban mezclados con otros fines en un solo rastreador. El segundo, que el marco legal era complejo y que la recomendación de la autoridad sobre aplicaciones se publicó en septiembre de 2024, mientras la inspección fue en marzo de 2024, a lo que la autoridad respondió que su doctrina sobre rastreadores se remonta a 2013 y 2020, y que la infracción no es nueva.
+
+Las empresas añadieron que habían cooperado con la autoridad y que desactivaron la herramienta en disputa los días 19 y 20 de diciembre de 2024, y la sustituyeron por una nueva en enero de 2025. La autoridad no aceptó eso como motivo de exención de la sanción, y dijo que el cumplimiento después de una infracción clara no borra la infracción, y que las empresas no demostraron que la nueva herramienta recoge el consentimiento donde debe. Por eso la autoridad añadió una multa coercitiva: las empresas deben demostrar en el mes siguiente a la notificación de la decisión que la nueva herramienta respeta el consentimiento, o deberán pagar 10.000 euros por cada día de retraso.
+
+Esa multa diaria es la parte que merece atención, porque cambia la naturaleza de la sanción. La multa fija se paga y se olvida, y la multa diaria hace que no demostrar sea más caro que reparar, y traslada la carga a la empresa: no es la autoridad la que debe demostrar que la herramienta es mala, sino la empresa la que debe demostrar que es buena.
+
+La decisión llegó además en un contexto más amplio que merece mención, porque leerla sola induce a error. Según el análisis, la autoridad francesa emitió 21 sanciones relacionadas con rastreadores en 2025, cerca de una cuarta parte del total de sus sanciones, lo que significa que es un campo de intervención constante y no un caso aislado. En octubre de 2026 el Consejo de la Unión Europea adoptó una posición que mantiene la regulación de los rastreadores dentro de la directiva sobre privacidad electrónica, con ampliación de excepciones y un plazo de cuatro meses antes de cualquier solicitud nueva tras un rechazo. En noviembre de 2026 la Comisión propuso una «ley de justicia digital» que prohíbe expresamente las interfaces engañosas, lo que podría llevar las barras de consentimiento al derecho de consumo.
+
+Eso significa que lo que la autoridad francesa sancionó en octubre no es una regla antigua que se olvida, sino una regla que Europa tiende a endurecer desde otro ángulo. Y la regla misma puede formularse en una frase: el rechazo debe respetarse, no solo mostrarse.
+
+La decisión que necesita un responsable de producto en una aplicación o un sitio se resume en cuatro pasos. El primero, que el estado del consentimiento sea un único valor que lea cada componente que envía una solicitud, y no un botón en la pantalla. El segundo, probar el estado de verdad: el evaluador pulsa «rechazar» y luego observa el tráfico de red, porque la única prueba sincera es lo que sale del dispositivo. El tercero, no mezclar fines múltiples en un solo rastreador, porque la mezcla anula la exención para todos los fines. El cuarto, documentar la reparación con pruebas, porque los reguladores piden demostración y no promesa.
+
+El grupo que cree estar a salvo es la aplicación que muestra una barra de consentimiento «por cumplir el formato»: botón de aceptar claro, botón de rechazar más pequeño y texto largo. La decisión dice que lo que se mide no es la forma sino el comportamiento posterior. Y la barra que parece equilibrada y tiene detrás un rastreador que no lee la decisión es peor que una barra mala, porque recoge los datos y finge respetar al mismo tiempo.
+
+Lo que no se sabe: si las empresas recurrieron, si demostraron en el mes fijado que la nueva herramienta respeta el consentimiento, y si se impondrá la multa diaria. Lo establecido es que un rastreador envió datos a un tercero después del rechazo del usuario, que la autoridad rechazó los argumentos de «necesidad del servicio» y «complejidad del marco», que la sanción es de siete millones de euros con amenaza diaria, y que el criterio con el que la autoridad medirá a otros es lo que sale del dispositivo después de pulsar rechazar.
+
+Más en este sitio: los tres millones de avisos de Ohio Health, la multa de 2,7 millones a una empresa de reparto y la multa al consejo sanitario escocés.
+
+También en árabe: النسخة العربية.

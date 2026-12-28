@@ -1,0 +1,35 @@
+---
+title: "Veintidós fallas en una noche: el catálogo es una orden de trabajo, no una noticia"
+date: "2026-12-18"
+category: "Vulnerabilidades"
+slug: "veintidos-fallas-en-una-noche-el-catalogo-es-una-orden"
+summary: "En la noche del 16 al 17 de diciembre, la Agencia de Ciberseguridad e Infraestructura de EE. UU. añadió veintidós vulnerabilidades a su catálogo de vulnerabilidades explotadas conocidas, en un lote que el sitio alemán heise describió como «inusualmente grande»."
+cover: "/assets/covers/veintidos-fallas-en-una-noche-el-catalogo-es-una-orden.webp"
+tags: ["Tecnología", "Vulnerabilidades"]
+---
+
+En la noche del 16 al 17 de diciembre, la Agencia de Ciberseguridad e Infraestructura de EE. UU. añadió veintidós vulnerabilidades a su catálogo de vulnerabilidades explotadas conocidas, en un lote que el sitio alemán heise describió como «inusualmente grande». El catálogo no es una lista de fallas graves sino de fallas de las que se ha probado que fueron explotadas en el mundo real, así que cada adición significa que la pregunta ya no es «¿podría explotarse?» sino «¿se explotó aquí?».
+
+Lo que importa a un responsable en este lote no son los números sino la variedad. Incluye una falla de cortafuegos Cisco con nota 10 en su servicio VPN, un recorrido de rutas en la interfaz de gestión FortiWeb con 9,8 que permite saltar la autenticación y ejecutar comandos como administrador, dos fallas de Veeam en su Service Provider Console, una con 9,5 que permite suplantar a un agente gestionado y robar sus credenciales, y una falla de F5 BIG-IP que permite a cualquiera con rol de Manager inyectar código por la API REST, junto a fallas más antiguas en Apache HTTP Server, la biblioteca ADOdb, el marco Next.js, Tomcat, Grafana, Argo CD, SAP NetWeaver, FileMaker Server, Zyxel y Chromium.
+
+El grupo que cree que esto le queda lejos es el que debería leer la lista entera. Incluye una falla de Apache seguida como CVE-2024-38474 que permite ejecutar scripts mediante mod_rewrite, una de ADOdb seguida como CVE-2025-46337 con nota 10 que permite inyección SQL, y una de Next.js seguida como CVE-2025-29927 que permite saltar la autorización cuando se gestiona en el middleware. Los propios números llevan el mensaje: fallas de 2024 y 2025 se añaden ahora, lo que significa que alguien no las ha parcheado todavía, y la explotación no espera a una actualización anual.
+
+La primera lección de este lote es de volumen. Un lote de 22 fallas en una noche no es algo que un equipo pueda manejar con un solo correo, es una lista que debe ordenarse por prioridad. El orden no es por nota sino por la pregunta práctica: ¿cuáles de estos productos usamos, cuáles están expuestos a internet y cuáles dan control total del activo una vez explotados? La nueva directiva de la agencia dice que la prioridad va a los activos de cara al público cuyo compromiso otorga «control total tras la explotación», y que los de menor riesgo pueden aplazarse.
+
+La segunda lección es la diferencia entre parchear y limpiar, que se repitió en tres fallas del lote. Según heise, Lava Security publicó un análisis de un ataque que usó la falla de FortiWeb para crear cuentas de administrador propias del atacante, y esas cuentas siguen funcionando después de una actualización. Quien parchea sin revisar cuentas cree que cerró la puerta mientras deja una llave dentro. Lo mismo vale para la falla de Veeam, donde la suplantación entrega las credenciales de un agente gestionado, y las credenciales robadas no se revocan con un parche.
+
+La tercera lección se refiere a las fallas que nunca llegan al catálogo. La nota de que Acronis aún no se ha añadido significa que hay fallas explotadas que los investigadores conocen y no están en la lista, y que el catálogo es un indicador, no un inventario. Heise informó de que los usuarios de la versión 1.9.4 del Acronis Backup Plugin para cPanel y WHM deben volver a la rama 1.9.3 porque la empresa aún prepara una corrección para la versión nueva, y que la empresa advierte de otras dos fallas corregidas por la versión 1.9.3.1036. Es una posición rara que vale decir con claridad: actualizar a lo más nuevo no siempre es el camino seguro, y a veces la solución es volver atrás.
+
+La cuarta lección importa más a los equipos de respuesta: la CISA no publica detalles de los ataques ni indicadores de compromiso. Heise dijo que esto deja «pocos indicadores» para ayudar a los administradores a investigar. El catálogo te dice qué parchear y no qué buscar. Quien espera indicadores listos seguirá esperando; quien quiere saber si una falla se explotó en sus sistemas debe construir la búsqueda desde la naturaleza de la falla: una cuenta que apareció, una ruta de archivo extraña, una solicitud inusual, un hueco en el registro.
+
+La decisión que necesita un responsable de seguridad cabe en cinco pasos prácticos. Primero, traducir el lote a un inventario: cuáles de los productos listados están realmente en uso, y en qué versión. Segundo, ordenar primero los activos de cara a internet, porque son los únicos que pueden explotarse antes de que llegue el parche. Tercero, examinar cada activo después de parchear en busca de señales de explotación en vez de suponer que está limpio porque la actualización funcionó. Cuarto, rotar los secretos que pasan por esos activos, desde claves de servicio hasta credenciales de agentes. Quinto, llevar un registro escrito de qué se parcheó, qué no y por qué, porque el próximo incidente empezará desde ese registro.
+
+La prioridad merece una pausa. Quien lea 22 fallas en una noche puede concluir que el sistema se derrumba, o que el anuncio está inflado. La verdad es más simple: el catálogo refleja lo que los investigadores encontraron y publicaron, no lo que ocurre en el mundo entero. Puede haber fallas explotadas que nadie conoce, y una falla de la lista puede no significar nada para una organización dada. Una buena decisión no se apoya en el número de fallas sino en un mapa de activos.
+
+Una nota final sobre fallas viejas es la más importante del lote. La presencia de una falla de Apache de 2024, una de Zyxel de 2022 y dos de Apple de 2022 en una lista de explotación activa en diciembre de 2026 significa que la vida útil de una falla no es un año sino mucho más. Los sistemas viejos que siguen funcionando porque «funcionan» son los que añaden nombres a la lista que la gente reconoce de hace años. Ese es el grupo que cree estar a salvo porque a nadie le importa, y en realidad solo está a salvo mientras a nadie le importe todavía.
+
+Lo que sigue siendo desconocido debe decirse: cuáles de estas fallas se explotaron realmente en Oriente Medio o en organizaciones árabes, y si los sectores de gobierno o financiero estuvieron entre las víctimas. La CISA no publicó nada sobre eso, y ninguna empresa regional comentó. Lo establecido es que el catálogo se convirtió en una larga orden de trabajo en una sola noche, y que quien lo lee como noticia pierde el tiempo que otro dedica a leerlo como plan.
+
+Más en este sitio: la falla de Cisco con nota 10, la falla IIS2Bleed y la Protección Avanzada de Google.
+
+También en árabe: النسخة العربية · y en inglés: English version.
