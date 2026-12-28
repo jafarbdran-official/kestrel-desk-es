@@ -6,6 +6,8 @@ slug: "morocco-kazoo-arrest-100000-patients-data"
 summary: "Las autoridades marroquíes anunciaron la detención del operador del grupo Kazu usado para llegar a datos de salud de decenas de miles de personas, en un caso que se cruza con una filtración de datos sanitarios en Nueva Zelanda, mientras el destino de los datos robados sigue sin conocerse."
 cover: "/assets/covers/morocco-kazoo-arrest-100000-patients-data.webp"
 tags: ["Marruecos", "Nueva Zelanda", "ransomware", "datos de salud", "detención"]
+canonical: "/2026/12/marruecos-detener-al-operador-de-kazu.html"
+noindex: true
 ---
 
 La policía de Nueva Zelanda anunció el 12 de diciembre que las autoridades marroquíes detuvieron a una persona sospechosa de operar el grupo de ransomware Kazu, bajo la supervisión del ministerio fiscal competente, y que la investigación internacional incautó su infraestructura digital y pruebas —según The Moorish Times y Le360 el 21 de diciembre y Assabah el 22 de diciembre—. La policía neozelandesa vinculó al grupo con el ataque de diciembre de 2025 a la plataforma Manage My Health, que afectó datos personales y médicos de unos 100.000 pacientes actuales y anteriores en Nueva Zelanda, con el grupo exigiendo unos 111.000 dólares neozelandeses por no publicar lo robado.

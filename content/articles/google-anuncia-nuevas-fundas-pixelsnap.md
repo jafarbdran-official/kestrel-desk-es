@@ -6,6 +6,8 @@ slug: "google-anuncia-nuevas-fundas-pixelsnap"
 summary: "El 12 de agosto de 2026 Google anunció nuevos accesorios para los teléfonos Pixel 11."
 cover: "/assets/covers/google-anuncia-nuevas-fundas-pixelsnap.webp"
 tags: ["Tecnología"]
+canonical: "/2026/12/pixelsnap-pixel-11.html"
+noindex: true
 ---
 
 ### Fundas

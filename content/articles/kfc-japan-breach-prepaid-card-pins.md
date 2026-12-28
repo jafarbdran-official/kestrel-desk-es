@@ -6,6 +6,8 @@ slug: "kfc-japan-breach-prepaid-card-pins"
 summary: "KFC Japón ha revelado que el 18 de diciembre de 2026 se produjo un acceso no autorizado a un servicio de análisis de datos en la nube operado por un proveedor externo, que ese mismo día hubo extracción de datos y que la empresa descubrió la intrusión el 19 de diciembre. Podrían haberse filtrado datos personales de miembros de su aplicación."
 cover: "/assets/covers/kfc-japan-breach-prepaid-card-pins.webp"
 tags: ["KFC Japón", "tarjetas prepago", "PIN", "datos personales", "proveedor cloud", "Japón"]
+canonical: "/2026/12/kfc-japon-1745-millones-de-cuentas-bajo.html"
+noindex: true
 ---
 
 KFC Japón ha revelado que el 18 de diciembre de 2026 se produjo un acceso no autorizado a un servicio de análisis de datos en la nube operado por un proveedor externo, que ese mismo día hubo operaciones de extracción de datos y que la empresa descubrió la intrusión el 19 de diciembre. Podrían haberse filtrado datos personales de miembros de su aplicación.

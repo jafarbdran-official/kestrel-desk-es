@@ -6,6 +6,8 @@ slug: "samsung-anade-la-sincronizacion-de"
 summary: "El 10 de noviembre de 2026 Samsung anunció la sincronización de Gallery con el almacenamiento de Google, en colaboración con Google, para ver fotos y vídeos en los dispositivos Galaxy compatibles."
 cover: "/assets/covers/samsung-anade-la-sincronizacion-de.webp"
 tags: ["Tecnología"]
+canonical: "/2026/12/samsung-gallery-google-sync.html"
+noindex: true
 ---
 
 ### Cómo funciona

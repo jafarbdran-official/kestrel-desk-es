@@ -6,6 +6,8 @@ slug: "hilight-en-el-pixel-11-pro-luces-de"
 summary: "El 13 de agosto de 2026 Google presentó HiLight en los Pixel 11 Pro, Pixel 11 Pro XL y Pixel 11 Pro Fold."
 cover: "/assets/covers/hilight-en-el-pixel-11-pro-luces-de.webp"
 tags: ["Tecnología"]
+canonical: "/2026/12/pixelsnap-hilight-pixel-11-pro.html"
+noindex: true
 ---
 
 ### Cómo funciona
