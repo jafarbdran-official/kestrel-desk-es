@@ -2,7 +2,7 @@
 title: "Barracuda cierra un fallo en su pasarela de correo: el parche detiene la entrada, no al intruso"
 date: "2026-12-19"
 category: "Vulnerabilidades"
-slug: "blog-post_19"
+slug: "barracuda-mail-gateway-patch-stops-entry"
 summary: "El 18 de diciembre, Barracuda Networks anunció una actualización de seguridad para su dispositivo Email Security Gateway (ESG) que cierra una vulnerabilidad explotada en ataques reales, registrada como CVE-2026-151754 y reportada por Mandiant."
 cover: "/assets/covers/blog-post_19.webp"
 tags: ["Barracuda", "pasarela de correo", "CVE-2026-151754", "explotación", "parches"]
