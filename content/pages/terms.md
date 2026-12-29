@@ -10,7 +10,7 @@ Este sitio es una plataforma informativa especializada en seguridad de la inform
 
 **Naturaleza del contenido:** Los materiales publicados son informativos y de concienciación. No constituyen asesoramiento de seguridad, jurídico o técnico vinculante, y no deben usarse en lugar de la revisión de un especialista en su caso.
 
-**Exactitud y correcciones:** Trabajamos para verificar la información antes de publicarla y citamos las fuentes originales. Cuando se produce un error lo corregimos en el propio artículo e indicamos la corrección. Para informar de un error: jfrbdran@gmail.com.
+**Exactitud y correcciones:** Trabajamos para verificar la información antes de publicarla y citamos las fuentes originales. Cuando se produce un error lo corregimos en el propio artículo e indicamos la corrección. Para informar de un error: contact@jafarbdran.com.
 
 **Enlaces externos:** El sitio contiene enlaces a otros sitios, y no somos responsables de su contenido ni de sus políticas.
 
@@ -18,4 +18,4 @@ Este sitio es una plataforma informativa especializada en seguridad de la inform
 
 **Modificación de las condiciones:** Estas condiciones pueden actualizarse cuando sea necesario, y rige la versión publicada aquí.
 
-**Contacto:** jfrbdran@gmail.com
+**Contacto:** contact@jafarbdran.com

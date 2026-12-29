@@ -1,105 +1,106 @@
 {
- "lang": "es",
- "dir": "ltr",
- "name": "Jafar Bdran",
- "tagline": "TECNOLOGÍA Y CIBERSEGURIDAD",
- "author": "Jafar Bdran",
- "origin": "https://es-news.jafarbdran.com",
- "desc": "Noticias de ciberseguridad y tecnología: ataques, vulnerabilidades, filtraciones de datos y privacidad, por el periodista Jafar Bdran.",
- "nav": [
-  "Tecnología",
-  "Filtraciones de datos",
-  "Ransomware",
-  "Seguridad corporativa",
-  "Privacidad",
-  "Vulnerabilidades",
-  "Dispositivos"
- ],
- "sections": {
-  "Tecnología": [
-   "tech-news",
-   "Lo que se mueve en tecnología: plataformas, empresas y decisiones que llegan a los usuarios."
+  "lang": "es",
+  "dir": "ltr",
+  "name": "Jafar Bdran",
+  "tagline": "TECNOLOGÍA Y CIBERSEGURIDAD",
+  "author": "Jafar Bdran",
+  "origin": "https://es-news.jafarbdran.com",
+  "desc": "Noticias de ciberseguridad y tecnología: ataques, vulnerabilidades, filtraciones de datos y privacidad, por el periodista Jafar Bdran.",
+  "nav": [
+    "Tecnología",
+    "Filtraciones de datos",
+    "Ransomware",
+    "Seguridad corporativa",
+    "Privacidad",
+    "Vulnerabilidades",
+    "Dispositivos"
   ],
-  "Filtraciones de datos": [
-   "data-leaks",
-   "Ataques y filtraciones que tocaron datos de personas: qué salió, quién lo reconoció y qué sigue sin confirmarse."
+  "sections": {
+    "Tecnología": [
+      "tech-news",
+      "Lo que se mueve en tecnología: plataformas, empresas y decisiones que llegan a los usuarios."
+    ],
+    "Filtraciones de datos": [
+      "data-leaks",
+      "Ataques y filtraciones que tocaron datos de personas: qué salió, quién lo reconoció y qué sigue sin confirmarse."
+    ],
+    "Ransomware": [
+      "ransomware",
+      "Grupos de rescate y sus víctimas: quién pagó, quién se negó y qué dice realmente un comunicado oficial."
+    ],
+    "Seguridad corporativa": [
+      "corporate-security",
+      "Incidentes que empiezan en un solo proveedor y alcanzan a miles de organizaciones."
+    ],
+    "Privacidad": [
+      "privacy",
+      "Qué se recoge sobre usted, quién puede conservarlo y cómo reducir lo que sale de sus manos."
+    ],
+    "Vulnerabilidades": [
+      "vulnerabilities",
+      "Fallos y errores de software: gravedad, afectados y si la corrección llegó de verdad."
+    ],
+    "Dispositivos": [
+      "devices",
+      "Teléfonos, ordenadores y accesorios: lanzamientos, actualizaciones y pruebas."
+    ],
+    "Artículos": [
+      "articles",
+      "Análisis más largos: la historia detrás de la noticia."
+    ],
+    "Investigación": [
+      "research",
+      "Investigaciones e informes extensos en ciberseguridad e información."
+    ]
+  },
+  "t": {
+    "menu": "Menú",
+    "search_ph": "Buscar en este sitio…",
+    "no_results": "Sin resultados",
+    "try_again": "Pruebe otra palabra",
+    "search_failed": "Búsqueda no disponible",
+    "lead": "Lo más destacado",
+    "latest": "Últimas publicaciones",
+    "all": "Todo",
+    "rss": "RSS",
+    "home": "Inicio",
+    "related": "Artículos relacionados",
+    "share": "Compartir:",
+    "copy": "Copiar enlace",
+    "copied": "Copiado",
+    "read": "min de lectura",
+    "items": "artículos",
+    "empty": "Aún no hay nada aquí. Esta sección se llena con su primer artículo.",
+    "about": "Sobre mí",
+    "policy": "Política editorial y correcciones",
+    "contact": "Contacto",
+    "rights": "Todos los derechos reservados",
+    "terms": "Términos y privacidad en",
+    "main_site": "el sitio principal",
+    "ifj": "Miembro de la Federación Internacional de Periodistas (IFJ)",
+    "nf_title": "Página no encontrada",
+    "nf_text": "La página que busca no existe o su dirección ha cambiado.",
+    "nf_btn": "Ir a la portada",
+    "stub_chip": "En migración",
+    "stub_text": "Esta página conserva una dirección del sitio antiguo. El artículo se reconstruirá aquí cuando llegue la exportación completa; la dirección y la fecha de publicación se mantienen.",
+    "stub_link": "Leerlo ahora en el sitio actual",
+    "logo_alt": "Logotipo de Jafar Bdran",
+    "mode": "Cambiar entre día y noche",
+    "search": "Buscar"
+  },
+  "months": [
+    "enero",
+    "febrero",
+    "marzo",
+    "abril",
+    "mayo",
+    "junio",
+    "julio",
+    "agosto",
+    "septiembre",
+    "octubre",
+    "noviembre",
+    "diciembre"
   ],
-  "Ransomware": [
-   "ransomware",
-   "Grupos de rescate y sus víctimas: quién pagó, quién se negó y qué dice realmente un comunicado oficial."
-  ],
-  "Seguridad corporativa": [
-   "corporate-security",
-   "Incidentes que empiezan en un solo proveedor y alcanzan a miles de organizaciones."
-  ],
-  "Privacidad": [
-   "privacy",
-   "Qué se recoge sobre usted, quién puede conservarlo y cómo reducir lo que sale de sus manos."
-  ],
-  "Vulnerabilidades": [
-   "vulnerabilities",
-   "Fallos y errores de software: gravedad, afectados y si la corrección llegó de verdad."
-  ],
-  "Dispositivos": [
-   "devices",
-   "Teléfonos, ordenadores y accesorios: lanzamientos, actualizaciones y pruebas."
-  ],
-  "Artículos": [
-   "articles",
-   "Análisis más largos: la historia detrás de la noticia."
-  ],
-  "Investigación": [
-   "research",
-   "Investigaciones e informes extensos en ciberseguridad e información."
-  ]
- },
- "t": {
-  "menu": "Menú",
-  "search_ph": "Buscar en este sitio…",
-  "no_results": "Sin resultados",
-  "try_again": "Pruebe otra palabra",
-  "search_failed": "Búsqueda no disponible",
-  "lead": "Lo más destacado",
-  "latest": "Últimas publicaciones",
-  "all": "Todo",
-  "rss": "RSS",
-  "home": "Inicio",
-  "related": "Artículos relacionados",
-  "share": "Compartir:",
-  "copy": "Copiar enlace",
-  "copied": "Copiado",
-  "read": "min de lectura",
-  "items": "artículos",
-  "empty": "Aún no hay nada aquí. Esta sección se llena con su primer artículo.",
-  "about": "Quiénes somos",
-  "policy": "Política editorial y correcciones",
-  "contact": "Contacto",
-  "rights": "Todos los derechos reservados",
-  "terms": "Términos y privacidad en",
-  "main_site": "el sitio principal",
-  "ifj": "Miembro de la Federación Internacional de Periodistas (IFJ)",
-  "nf_title": "Página no encontrada",
-  "nf_text": "La página que busca no existe o su dirección ha cambiado.",
-  "nf_btn": "Ir a la portada",
-  "stub_chip": "En migración",
-  "stub_text": "Esta página conserva una dirección del sitio antiguo. El artículo se reconstruirá aquí cuando llegue la exportación completa; la dirección y la fecha de publicación se mantienen.",
-  "stub_link": "Leerlo ahora en el sitio actual",
-  "logo_alt": "Logotipo de Jafar Bdran",
-  "mode": "Cambiar entre día y noche",
-  "search": "Buscar"
- },
- "months": [
-  "enero",
-  "febrero",
-  "marzo",
-  "abril",
-  "mayo",
-  "junio",
-  "julio",
-  "agosto",
-  "septiembre",
-  "octubre",
-  "noviembre",
-  "diciembre"
- ]
+  "person_desc": "Soy Jafar Bdran, investigador de seguridad y periodista especializado en ciberseguridad y medios digitales."
 }
