@@ -1,22 +1,21 @@
 ---
 title: "Condiciones de uso"
 slug: "terms"
-dir: "rtl"
 summary: "Condiciones de uso"
 ---
 
-هذا الموقع منصة إخبارية متخصصة بأمن المعلومات وحماية الخصوصية، يصدر عن الصحفي جعفر بدران.
+Este sitio es una plataforma informativa especializada en seguridad de la información y protección de la privacidad, publicada por el periodista Jafar Bdran.
 
-**الملكية الفكرية:** جميع المواد المنشورة هنا، نصوصاً وصوراً وتصميماً، ملك لصاحب الموقع ما لم يُذكر خلاف ذلك. يُسمح بالاقتباس لأغراض صحفية أو تعليمية مع ذكر المصدر واسم الكاتب ورابط المادة الأصلية. إعادة النشر الكامل أو الترجمة الكاملة تتطلبان إذناً كتابياً.
+**Propiedad intelectual:** Todos los materiales publicados aquí, textos, imágenes y diseño, pertenecen al propietario del sitio salvo que se indique lo contrario. Se permite la cita con fines periodísticos o educativos citando la fuente, el nombre del autor y un enlace al artículo original. La republicación completa o la traducción completa requieren permiso por escrito.
 
-**طبيعة المحتوى:** المواد المنشورة إخبارية وتوعوية. لا تُعدّ استشارة أمنية أو قانونية أو تقنية ملزمة، ولا ينبغي الاعتماد عليها بديلاً عن مراجعة مختص في حالتك.
+**Naturaleza del contenido:** Los materiales publicados son informativos y de concienciación. No constituyen asesoramiento de seguridad, jurídico o técnico vinculante, y no deben usarse en lugar de la revisión de un especialista en su caso.
 
-**الدقة والتصحيح:** نعمل على التحقق من المعلومات قبل نشرها ونذكر المصادر الأصلية. عند وقوع خطأ نصححه في المادة نفسها ونشير إلى التصحيح. للتبليغ عن خطأ: jfrbdran@gmail.com.
+**Exactitud y correcciones:** Trabajamos para verificar la información antes de publicarla y citamos las fuentes originales. Cuando se produce un error lo corregimos en el propio artículo e indicamos la corrección. Para informar de un error: jfrbdran@gmail.com.
 
-**الروابط الخارجية:** يحتوي الموقع على روابط لمواقع أخرى، ولا نتحمل مسؤولية محتواها أو سياساتها.
+**Enlaces externos:** El sitio contiene enlaces a otros sitios, y no somos responsables de su contenido ni de sus políticas.
 
-**التعليقات والمراسلات:** الموقع لا يستقبل تعليقات عامة. المراسلات المرسلة إلى بريد الموقع تُعامل على أنها سرية، وتُنشر منها فقط ما يوافق صاحبه على نشره صراحة.
+**Comentarios y correspondencia:** El sitio no acepta comentarios públicos. La correspondencia enviada a la dirección de correo del sitio se trata como confidencial, y solo se publica de ella lo que su autor acepta publicar explícitamente.
 
-**تعديل الشروط:** قد تُحدَّث هذه الشروط عند الحاجة، ويُعمل بالنسخة المنشورة هنا.
+**Modificación de las condiciones:** Estas condiciones pueden actualizarse cuando sea necesario, y rige la versión publicada aquí.
 
-**للتواصل:** jfrbdran@gmail.com
+**Contacto:** jfrbdran@gmail.com
