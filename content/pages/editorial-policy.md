@@ -22,7 +22,7 @@ Las ediciones no árabes se traducen automáticamente del texto árabe y no son 
 
 Cuando un artículo publicado es erróneo, se corrige el propio artículo y la corrección se anota al pie con su fecha. Los artículos no se borran ni se reescriben en silencio. Un error sustancial lleva un aviso en la cabecera.
 
-Para informar de un error: <a href="/p/contact.html">contacto</a> con el enlace del artículo y la descripción del problema.
+Para informar de un error: [contacto](/p/contact.html) con el enlace del artículo y la descripción del problema.
 
 <h2>Imágenes</h2>
 

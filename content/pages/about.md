@@ -12,4 +12,4 @@ Escribe aquí sobre filtraciones de datos, vulnerabilidades, ransomware, políti
 
 Esta es la edición española de su sitio de noticias. Se traduce del original árabe, que es la referencia en caso de discrepancia. Es miembro de la Federación Internacional de Periodistas (IFJ).
 
-Para correspondencia y correcciones: <a href="/p/contact.html">contacto</a>.
+Para correspondencia y correcciones: [contacto](/p/contact.html).
