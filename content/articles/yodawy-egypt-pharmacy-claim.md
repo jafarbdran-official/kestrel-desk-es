@@ -1,0 +1,33 @@
+---
+title: "Datos de Yodawy a la venta: qué significa un historial de pedidos de farmacia, incluso antes de que alguien confirme la brecha"
+date: "2026-12-29"
+category: "Filtraciones de datos"
+slug: "yodawy-egypt-pharmacy-claim"
+summary: "Un usuario del foro de piratería PwnForums, con el alias Lenken, ha ofrecido una base de datos que dice haber sido robada de Yodawy, la plataforma egipcia de pedidos en farmacia en línea y prestaciones de seguros de salud. Según la publicación del vendedor, el conjunto contiene 550.858 registros de…"
+cover: "/assets/covers/yodawy-egypt-pharmacy-claim.webp"
+tags: ["Yodawy", "Egipto", "farmacia en línea", "oferta de venta", "foro de piratería", "phishing", "protección de datos"]
+---
+
+Un usuario del foro de piratería PwnForums, con el alias Lenken, ha ofrecido una base de datos que dice haber sido robada de Yodawy, la plataforma egipcia de pedidos en farmacia en línea y prestaciones de seguros de salud. Según la publicación del vendedor, el conjunto contiene 550.858 registros de clientes, 5,2 millones de registros de pedidos y 839 cuentas de empleados, con filas de muestra publicadas como prueba y el conjunto completo disponible a través del servicio de depósito en garantía del foro.
+
+Al Arabiya informó de la oferta el 28 de diciembre, citando un informe publicado por la cuenta Daily Dark Web en X, y hify.ai la recogió el mismo día. Lo primero que hay que decir con claridad: son afirmaciones que no han sido verificadas de forma independiente, y Yodawy no ha comentado ni confirmado ninguna brecha en sus sistemas. Lo que un lector tiene hoy es un anuncio de venta en un foro, no una divulgación de la empresa.
+
+Las afirmaciones merecen atención igualmente, porque lo que se describe no son datos bancarios sino un historial de compras en farmacia. Los registros de clientes, tal como se describen, contienen nombres en árabe y en alfabeto latino, números de móvil y alternativos, direcciones de calle e información sobre la aseguradora o el empleador vinculados al cliente. Los registros de pedidos contienen el valor, el estado, la fecha y la hora, y detalles de entrega. Los registros de empleados contienen nombres de inicio de sesión internos y correos corporativos.
+
+La diferencia entre esto y una filtración de correo corriente es la inferencia. Un registro de farmacia no dice qué enfermedad tiene una persona, pero dice qué compró, cuándo, por cuánto y dónde, y eso puede bastar para inferir una condición de salud con razonable confianza: un medicamento crónico repetido, un producto ligado a un tratamiento concreto, un patrón de compra que apunta a un cuidado continuo. Ahí está el peligro: un nombre, una dirección y un teléfono unidos a un historial de farmacia forman un perfil más sensible que el de una cuenta corriente, incluso sin ningún expediente médico adjunto.
+
+Los usos probables son tres, por orden de probabilidad. Primero, un phishing más afilado: un mensaje que nombra un pedido concreto, una franja de entrega o una aseguradora resulta convincente porque conoce un detalle que solo sabría quien trató con la plataforma. Segundo, suplantación o extorsión basada en el tipo de productos comprados, que es el riesgo más grave de esta clase de filtraciones y el menos comentado. Tercero, el ataque al personal: nombres de inicio de sesión internos y direcciones corporativas abren la puerta a relleno de credenciales o a mensajes de suplantación que parecen internos.
+
+Tres preguntas deberían preceder a cualquier confirmación. Primera: ¿son recientes los registros? Las muestras publicadas dicen que sí, y eso por sí solo justifica una respuesta de la empresa. Segunda: ¿contienen lo suficiente para atar un registro a una persona real? Un nombre, un teléfono, una dirección y un pedido hacen exactamente eso. Tercera: ¿se ha notificado a un regulador? En Egipto el órgano competente es el Centro de Protección de Datos Personales, y preguntarle es legítimo incluso antes de que la empresa comente.
+
+La lección técnica no es solo sobre Yodawy: cualquier plataforma que combine identidad, entrega, pago y seguro reúne en un lugar suficiente información para construir el perfil de una persona, y el valor de ese perfil no se mide por el número de registros sino por la facilidad con que un atacante puede atar un registro a una persona. Un millón de registros sin dirección ni teléfono es menos peligroso que medio millón con ambos.
+
+La decisión práctica para un cliente en Egipto o en cualquier otro lugar no espera confirmación oficial. Cambie la contraseña si la usó en Yodawy y en otra cuenta, deje de reutilizarla, trate como sospechoso cualquier mensaje que mencione un pedido o una prestación de seguro y pida un código o datos de tarjeta, y verifique por los canales publicados de la plataforma y no por un enlace dentro del mensaje. Para el personal, una contraseña distinta para cada sistema interno y un aviso al equipo de seguridad ante cualquier mensaje que pida datos de acceso.
+
+La decisión corporativa trata de lo que se guarda, no de lo que se filtra. ¿Necesita una plataforma de farmacia conservar la dirección completa después de la entrega? ¿Necesita conservar los pedidos con ese nivel de detalle durante años? ¿Y cuántas personas dentro de la empresa pueden leer la tabla que une nombre con teléfono, dirección y pedido? Son preguntas de diseño, y responderlas antes de un incidente cuesta menos que cualquier comunicado después.
+
+El contexto regulatorio egipcio: la ley número 151 de 2020 sobre protección de datos personales impone al responsable del tratamiento deberes de protección y notificación, y la pregunta que queda abierta en cada incidente de este tipo es la capacidad de aplicación, es decir, quién comprueba, con qué rapidez y cuál es la sanción práctica para una empresa que ni comenta ni divulga.
+
+Si la oferta es auténtica, la fecha que importa no es la de publicación sino la de extracción. Las muestras de pedidos publicadas llevan marcas de tiempo que llegan a finales de diciembre de 2026, lo que, si es exacto, significa que los datos salieron hace poco y que la brecha no es antigua. Si no es auténtica, lo que importa es que la empresa no ha negado ni confirmado, y el silencio en estos casos no es inocencia ni culpa sino un vacío que una pregunta directa de periodistas y del regulador debería llenar.
+
+La lección más allá de esta plataforma y este país: las filtraciones que importan no son solo las que anuncia una gran empresa con un comunicado pulido, sino las que aparecen primero en un foro como una oferta de venta y que todos deciden ignorar porque nadie las confirmó. El plazo real del cliente empieza en la oferta, no en el comunicado.
