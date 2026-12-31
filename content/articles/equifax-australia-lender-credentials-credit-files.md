@@ -1,0 +1,33 @@
+---
+title: "Equifax Australia: las credenciales de un solo prestamista abrieron los informes de crédito de personas que nunca habían oído hablar de él"
+date: "2026-12-31T14:03:17+03:00"
+category: "تسريبات البيانات"
+slug: "equifax-australia-lender-credentials-credit-files"
+summary: "Equifax Australia informó de que un tercero no autorizado utilizó credenciales asignadas a uno de sus clientes prestamistas para acceder a varios informes de crédito individuales durante un periodo de tres días, que ha desactivado ese acceso y que trabaja para entender cómo se us"
+cover: "/assets/covers/equifax-australia-lender-credentials-credit-files.webp"
+tags: ["Equifax", "Australia", "informe de crédito", "credenciales", "robo de identidad", "préstamos", "prohibición de consulta"]
+---
+
+Equifax Australia informó de que un tercero no autorizado utilizó credenciales asignadas a uno de sus clientes prestamistas para acceder a varios informes de crédito individuales durante un periodo de tres días, que ha desactivado ese acceso y que trabaja para entender cómo se usaron las credenciales. La empresa no precisó cuántos informes fueron consultados.
+
+Pepper Money, prestamista no bancario cotizado en la bolsa australiana que gestiona una cartera de préstamos cercana a los 40.000 millones de dólares australianos, dijo que las credenciales eran suyas, que no solicitó esas consultas y no tiene relación conocida con las personas afectadas, que no ha recibido solicitudes de préstamo relacionadas, que no hay indicios de que sus sistemas o su base de datos de clientes hayan sido comprometidos y que colabora con Equifax para entender el alcance del incidente.
+
+El Sydney Morning Herald informó de que los estafadores suplantaron al prestamista para obtener decenas de informes de crédito y que las credenciales utilizadas pertenecían a Pepper Money como cliente corporativo de Equifax. La ABC dijo conocer al menos diez personas notificadas de que alguien había intentado obtener un préstamo de mil dólares a su nombre con ese mismo prestamista, y que no eran clientes suyos.
+
+La condición técnica aquí no es un servidor vulnerado sino un derecho de consulta secuestrado. El negocio de Equifax se basa en consultas automatizadas que envían los prestamistas con credenciales que la empresa emite, y cada credencial no abre un solo informe sino que otorga el derecho a preguntar por cualquiera cuyos datos se presenten. La unidad de la brecha no es por tanto el informe sino la capacidad de consultar, y eso hace que un incidente así sea más grave que su tamaño anunciado.
+
+La cifra pequeña del préstamo no es un detalle. Mil dólares pasan normalmente los controles automatizados sin revisión humana, lo que lo hace idóneo como sondeo: el estafador primero necesita saber que tu informe está lo bastante limpio para pasar, y después necesita establecer que tu identidad es utilizable. La consulta al buró de crédito es, por tanto, el primer paso del robo y no su consecuencia.
+
+Tres días son una ventana suficiente para que el estafador permanezca oculto. Un prestamista legítimo consulta cientos de informes al día, así que las consultas del atacante no destacan como anomalía salvo que se cotejen con las solicitudes de préstamo a las que deberían corresponder. Quien no compara la consulta con la solicitud no ve nada, y esa es la brecha que el atacante usó durante tres días.
+
+¿Quién está realmente expuesto? No los clientes de Pepper Money, que dice no haber recibido solicitudes. El expuesto es alguien sin relación con ninguna de las dos empresas cuyo informe fue leído porque un estafador pudo suplantar a un prestamista. Un informe de crédito no es una hoja: lleva tu nombre y dirección, tu historial de direcciones, tu número de carné, tus empleadores, todos los que han preguntado por ti durante años y tu historial de pagos e impagos. Es la descripción completa de una persona que puede ser suplantada, no la de una sola operación.
+
+El problema práctico es que la notificación llega por correo postal, a una dirección que puede ser antigua, como dijeron ambas empresas al señalar que los afectados serán avisados por correo con un bloqueo temporal en sus informes. Eso significa que quien se mudó no lo sabrá, quien no abre su correo no lo sabrá, y el bloqueo temporal caduca mientras la información permanece en manos de quien la leyó.
+
+La única medida que funciona de verdad es la que el individuo puede activar por sí mismo: la prohibición de consulta, que impide a cualquier organización consultar su informe o abrir una cuenta nueva a su nombre hasta que se levante. La ABC citó a una mujer que dijo que la prohibición que había puesto en su informe fue lo que impidió que se tomara un préstamo a su nombre. Esa es la diferencia entre una medida que evita el daño y otra que lo comunica después.
+
+La decisión del defensor tiene tres capas. La primera, en el buró: las credenciales corporativas no deben ser una llave maestra sino una consulta vinculada al consentimiento de una persona concreta y a una finalidad concreta, con detección de patrones anómalos, como decenas de consultas con una sola credencial en pocas horas sin solicitudes de préstamo correspondientes. La segunda, en el prestamista: las credenciales son un secreto como cualquier otro y necesitan rotación, doble factor, restricción a direcciones de red conocidas y un registro que muestre quién consultó a quién. La tercera, en quien aprueba préstamos pequeños: mil dólares no deberían pasar solo con un informe de crédito, porque el informe dice que el expediente es bueno, no que el solicitante sea su titular.
+
+El incidente tampoco está aislado en Australia. La ABC señaló que más de cincuenta grandes empresas han sufrido ataques en el último mes, entre ellas Woolworths y Australia Post. El mismo día, CommSec, la plataforma de negociación del Commonwealth Bank, avisó a algunos clientes con cuentas de negociación internacional de que sus carnés de conducir, pasaportes y fotografías digitales habían sido robados en una brecha en un servicio externo de verificación de identidad llamado AU10TIX. El patrón es el mismo: se ataca la capa que verifica la identidad, porque guarda la llave de todo lo que hay detrás.
+
+La lección debe llegar también al lector árabe, porque el modelo de «el prestamista consulta sobre ti» es global. Tu informe de crédito no es una fila en una base de datos, es permiso para endeudarte en tu nombre. Protegerlo no consiste en una contraseña más fuerte sino en hacer que la consulta sea exigible: quién preguntó, en nombre de quién y con el consentimiento de quién. Hasta que eso sea la norma, el paso que está en tus manos es saber dónde se guarda tu informe y saber cómo cerrar la puerta a las consultas sobre él.
