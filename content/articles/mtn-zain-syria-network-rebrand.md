@@ -1,7 +1,7 @@
 ---
 title: "De MTN a Zain Siria: qué cambia realmente en los teléfonos de 6,3 millones de abonados desde el 1 de enero"
 date: "2026-12-31"
-category: ""
+category: "أخبار تقنية"
 slug: "mtn-zain-syria-network-rebrand"
 summary: "Zain Siria asumió la gestión de la red de MTN Siria tras pagar 747 millones de dólares en tasas de licencia, con inicio de operaciones el 1 de enero de 2027 bajo el código temporal «417-02» antes del lanzamiento de la marca, y la compañía afirma que las tarjetas SIM, los saldos y los paquetes no cambian."
 cover: "/assets/covers/mtn-zain-syria-network-rebrand.webp"
