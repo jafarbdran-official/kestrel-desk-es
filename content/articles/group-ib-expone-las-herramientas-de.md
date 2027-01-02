@@ -2,6 +2,7 @@
 title: "Group-IB expone las herramientas de Patchwork y el malware BADNEWS usados contra objetivos gubernamentales y de telecomunicaciones en Pakistán"
 date: "2026-12-06"
 category: "Vulnerabilidades"
+sections: ["Ciberguerra"]
 slug: "group-ib-expone-las-herramientas-de"
 summary: "Investigadores de Group-IB encontraron dos directorios abiertos operados por Patchwork, un actor de amenazas vinculado a la India. Los archivos muestran cómo el grupo ejecuta ataques contra redes gubernamentales, de telecomunicaciones y de proveedores de internet en Pakistán y países vecinos."
 cover: "/assets/covers/group-ib-expone-las-herramientas-de.webp"
