@@ -2,6 +2,7 @@
 title: "Cuando el valor de una intrusión se mide en días: cómo la Guardia Costera de Filipinas se convirtió en objetivo de un espionaje que sigue la planificación en tiempo real"
 date: "2026-12-15"
 category: "Seguridad corporativa"
+sections: ["Ciberguerra"]
 slug: "cuando-el-valor-de-una-intrusion-se-mide-en-dias-como"
 summary: "El 14 de diciembre, el Philippine Star informó de las conclusiones de una investigación de una empresa de ciberseguridad, según la cual una operación de espionaje vinculada a China tuvo como objetivo organizaciones de al menos 23 países, que la Guardia Costera de Filipinas recibió más comandos de pirateo que cualquier otra víctima identificada, y que lo buscado eran documentos sobre despliegues en el Mar de…"
 cover: "/assets/covers/cuando-el-valor-de-una-intrusion-se-mide-en-dias-como.webp"
