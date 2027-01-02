@@ -2,6 +2,7 @@
 title: "No es un servidor lo que se rompe sino una relación: cómo la inteligencia rusa intenta quedarse con la cuenta de Signal de un funcionario finlandés"
 date: "2026-12-18"
 category: "Privacidad"
+sections: ["Ciberguerra"]
 slug: "no-es-un-servidor-lo-que-se-rompe-sino-una-relacion"
 summary: "El 17 de diciembre, el Servicio de Seguridad e Inteligencia de Finlandia anunció que servicios de inteligencia rusos habían intentado apoderarse de las cuentas de Signal de empleados del gobierno finlandés que trabajan en política exterior y de seguridad, según Associated Press."
 cover: "/assets/covers/no-es-un-servidor-lo-que-se-rompe-sino-una-relacion.webp"
