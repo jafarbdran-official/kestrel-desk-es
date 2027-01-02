@@ -2,6 +2,7 @@
 title: "Prepárense para la posibilidad de un corte de internet: qué hacer ahora, antes de que la red se detenga"
 date: "2027-01-02T17:12:17+03:00"
 category: "أخبار تقنية"
+sections: ["Ciberguerra"]
 slug: "gulf-internet-outage-submarine-cables-preparedness"
 summary: "Con la escalada de las tensiones en la región, sigue en pie la posibilidad de que los cables submarinos de internet o la infraestructura de telecomunicaciones sean objeto de un ataque, lo que podría provocar perturbaciones amplias en los servicios de internet y comunicaciones, y"
 cover: "/assets/covers/gulf-internet-outage-submarine-cables-preparedness.webp"
