@@ -2,6 +2,7 @@
 title: "Una página falsa de reserva de invitados: cómo se ataca a los think tanks en el idioma de las invitaciones de prensa"
 date: "2026-12-18"
 category: "Seguridad corporativa"
+sections: ["Ciberguerra"]
 slug: "una-pagina-falsa-de-reserva-de-invitados"
 summary: "El 17 de diciembre la firma de ciberseguridad Iru publicó un informe sobre una campaña de espionaje que atribuye con confianza moderada a un grupo vinculado al gobierno iraní, dirigida a investigadores y antiguos funcionarios mediante sitios que imitan a CBS News y al Atlantic Council, incluidos formularios falsos de reserva de invitados y de inscripción a reuniones."
 cover: "/assets/covers/una-pagina-falsa-de-reserva-de-invitados.webp"
