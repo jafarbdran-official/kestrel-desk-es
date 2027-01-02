@@ -2,6 +2,7 @@
 title: "Un mensaje amable primero y una contraseña después: cómo TA393 construye una relación con un objetivo del Golfo antes de robarlo"
 date: "2026-12-16"
 category: "Seguridad corporativa"
+sections: ["Ciberguerra"]
 slug: "un-mensaje-amable-primero-y-una-contrasena-despues"
 summary: "El 16 de diciembre, Proofpoint publicó una investigación sobre un grupo de espionaje al que llama TA393, y dijo que había seguido su actividad de noviembre de 2025 a septiembre de 2026 y que ataca sobre todo a organizaciones gubernamentales, de inversión y de energía en Emiratos Árabes Unidos y Arabia Saudí, además de consultoras, despachos de abogados e instituciones asesoras que trabajan con ellas."
 cover: "/assets/covers/un-mensaje-amable-primero-y-una-contrasena-despues.webp"
