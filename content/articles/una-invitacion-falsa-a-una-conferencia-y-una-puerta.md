@@ -2,6 +2,7 @@
 title: "Una invitación falsa a una conferencia y una puerta trasera real: una campaña iraní apunta a los expertos a los que llaman los periodistas"
 date: "2026-12-18"
 category: "Seguridad corporativa"
+sections: ["Ciberguerra"]
 slug: "una-invitacion-falsa-a-una-conferencia-y-una-puerta"
 summary: "El 17 de diciembre, la firma de seguridad Iru publicó un informe según el cual un grupo «probablemente» vinculado al gobierno iraní construyó páginas que imitan a CBS News y al Atlantic Council para empujar a objetivos de espionaje entre exfuncionarios y académicos a registrarse como invitados o reservar reuniones, según CyberScoop."
 cover: "/assets/covers/una-invitacion-falsa-a-una-conferencia-y-una-puerta.webp"
