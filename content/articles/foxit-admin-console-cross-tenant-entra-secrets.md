@@ -1,12 +1,22 @@
 ---
 title: "Claves que entran en tu tenant sin contraseña: un fallo entre inquilinos en la consola de Foxit abrió las puertas de Microsoft a sus clientes"
 date: "2027-01-01T11:05:24+03:00"
+updated: "2027-01-02T12:06:00+03:00"
 category: "ثغرات وبرمجيات"
 slug: "foxit-admin-console-cross-tenant-entra-secrets"
 summary: "Foxit informó el 31 de diciembre de que está notificando a clientes un incidente de seguridad que afectó a sistemas de Foxit, incluida la consola de administración, de que atacantes accedieron a determinadas configuraciones de integración y credenciales de clientes y de que inves"
 cover: "/assets/covers/foxit-admin-console-cross-tenant-entra-secrets.webp"
 tags: ["Foxit", "Entra ID", "fallo entre inquilinos", "secretos de cliente", "inicio de sesión único", "sincronización de directorio", "cadena de suministro", "Microsoft 365", "nube", "Huntress"]
 ---
+Actualización, 2 de enero de 2027
+
+El 1 de enero Foxit amplió el alcance del incidente que anunció el 31 de diciembre. Después de que la consola de administración de Foxit fuera el sistema afectado declarado, la empresa dijo que su investigación había identificado actividad no autorizada en Foxit eSign, Foxit Account y ciertos sistemas internos, y que el incidente «aún no está completamente contenido».
+
+Las cifras que publicó son enteramente nuevas. La información de configuración de inicio de sesión de aproximadamente 11.000 organizaciones clientes podría haber sido accedida, y se estima que entre 4.500 y 5.000 de ellas podrían tener expuestas credenciales de proveedores de identidad. Al menos 114 organizaciones han informado de uso real o intentado de las credenciales. En eSign se accedió a 920 cuentas, unas 889 de prueba, y la investigación confirmó 52 descargas no autorizadas de documentos desde cuentas de prueba internas de Foxit que no contenían información de clientes, además de uso no autorizado confirmado de una credencial de API.
+
+Lo que puede haber quedado afectado, según el comunicado: nombres y correos de clientes, credenciales de integración de Microsoft, Google, Okta y otros proveedores de identidad, claves de API de ciertos servicios, tokens de inicio de sesión asociados a Foxit Account, y documentos de clientes en ciertas cuentas de eSign. La empresa dice que investiga si se accedió a contraseñas, pero confirma por ahora que no se han comprometido contraseñas de eSign ni de eSign Genie.
+
+Para un cliente, lo que ha cambiado en la práctica: cambiar la contraseña no basta y no invalida los tokens ya emitidos, y puede haber claves de API en uso que nadie sabe que existen. Los pasos que pide la empresa: borrar todos los secretos de sincronización de directorio en Entra, incluidos los antiguos y los de reemplazo, no crear uno nuevo ni reanudar la sincronización hasta que Foxit lo confirme, revisar la configuración de inicio de sesión único con el administrador del proveedor de identidad, revocar y sustituir las claves de API de eSign, y exportar los registros de inicio de sesión y auditoría antes de que caduquen y revisarlos en busca de accesos inesperados, incluida la dirección conocida del atacante, sin limitar la revisión a ella.
 
 Foxit informó el 31 de diciembre de que está notificando a clientes un incidente de seguridad que afectó a sistemas de Foxit, incluida la consola de administración, de que atacantes accedieron a determinadas configuraciones de integración y credenciales de clientes y de que investiga el alcance completo. En su comunicado dijo que detectó actividad inusual en la consola el 29 de diciembre a las 14:52 hora del Pacífico, atribuida a actores de amenaza, que la investigación vinculó la actividad con un incidente de reconocimiento separado del 24 de noviembre, que los atacantes explotaron una vulnerabilidad de autorización entre inquilinos para llegar a configuraciones y credenciales de algunos clientes, y que también observó inicios de sesión no autorizados en aplicaciones de Microsoft Entra ID. Añadió que hasta ahora no ha encontrado pruebas de que los atacantes entraran directamente en la consola de administración de un cliente afectado.
 
