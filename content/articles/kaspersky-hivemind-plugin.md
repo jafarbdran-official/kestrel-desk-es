@@ -2,6 +2,7 @@
 title: "Kaspersky descubre HiveMind: un nuevo complemento malicioso que funciona en memoria en una campaña de espionaje contra Rusia y Bielorrusia"
 date: "2026-12-07"
 category: "Vulnerabilidades"
+sections: ["Ciberguerra"]
 slug: "kaspersky-hivemind-plugin"
 summary: "Investigadores de Kaspersky descubrieron un complemento nuevo y hasta ahora desconocido, llamado HiveMind, y vincularon tres puertas traseras a una campaña de espionaje dirigida a entidades de Rusia y Bielorrusia, según Security Affairs."
 cover: "/assets/covers/kaspersky-hivemind-plugin.webp"
