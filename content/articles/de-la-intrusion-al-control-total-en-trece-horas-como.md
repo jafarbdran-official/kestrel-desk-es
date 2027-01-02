@@ -2,6 +2,7 @@
 title: "De la intrusión al control total en trece horas: cómo los marcos de agentes cambiaron lo que significa parchear"
 date: "2026-12-15"
 category: "Vulnerabilidades"
+sections: ["Ciberguerra"]
 slug: "de-la-intrusion-al-control-total-en-trece-horas-como"
 summary: "El 14 de diciembre, Associated Press informó, citando investigaciones de tres empresas de ciberseguridad, de que varias agencias federales, estatales y locales de Estados Unidos habían sido atacadas explotando una vulnerabilidad recientemente revelada en software de Microsoft, de que los investigadores describieron una campaña impulsada por inteligencia artificial que dio a los atacantes acceso a un amplio espectro…"
 cover: "/assets/covers/de-la-intrusion-al-control-total-en-trece-horas-como.webp"
