@@ -2,6 +2,7 @@
 title: "Las refinerías de Orlen funcionan mientras los pagos tropiezan: cómo los sistemas de un gigante energético se construyeron para trabajar como una isla"
 date: "2026-12-17"
 category: "Seguridad corporativa"
+sections: ["Ciberguerra"]
 slug: "las-refinerias-de-orlen-funcionan-mientras-los-pagos"
 summary: "Actualización del 20 de diciembre de 2026: el ministro polaco de Digitalización, Krzysztof Gawkowski, confirmó el 18 de diciembre que el ataque a Orlen fue un ataque con ransomware y que los servicios de seguridad del Estado ayudan a la empresa, según informaron el diario The Record y el sitio Heise."
 cover: "/assets/covers/las-refinerias-de-orlen-funcionan-mientras-los-pagos.webp"
